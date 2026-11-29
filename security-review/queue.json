@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:04:31.221397Z",
+  "generated_at": "2026-11-29T18:04:23.867211Z",
   "item_count": 31,
   "items": [
     {
@@ -267,27 +267,27 @@
       "source_commit": ""
     },
     {
-      "artifact_sha256": "eb1df3888452825f8712af62caae8bea22056f2c39859389f620f11a5c601c1a",
+      "artifact_sha256": "bcf1c7a02c7ddb6c7b9a2e3a9daf0d04495977f3d763508bb055f69cb7138b6e",
       "baseline_artifact_sha256": "",
       "baseline_release": "",
       "changed_capabilities": [],
       "comparison_status": "baseline_not_found",
       "error_count": 0,
       "final_classification": "BLOCK",
-      "first_seen_at": "2026-11-14T21:49:22.253082Z",
+      "first_seen_at": "2026-11-29T18:04:23.867211Z",
       "plugin_name": "Muon",
       "priority": "critical",
       "reasons": [
         "blocked_by_policy",
         "baseline_unavailable"
       ],
-      "release": "0.5.0.3",
+      "release": "0.5.0.4",
       "repository": "https://github.com/wtlnetwork/muon",
       "reviewer_attention_count": 0,
       "risk_score": 1307,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "3538ce493e1ebd88f8aa3b1a0e35cbe060afa37a"
+      "source_commit": "23278eb7b3d95a9e474aa6632c0b4798ee170a2b"
     },
     {
       "artifact_sha256": "",
@@ -841,7 +841,7 @@
       "source_commit": "93e8cfe0769001404d5f86b7f959c6e29e5db08a"
     },
     {
-      "artifact_sha256": "ffff63ccf63a711f3fb0519f7b89231bce0d4871c9f1370c926faeed91e46fd2",
+      "artifact_sha256": "1ba0c2c8d7c2b1cd865d10f94d0567ae6b51427c7018a8afd108ba805460affb",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -863,7 +863,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +13/-1",
+          "summary": "network destinations +17/-1",
           "title": "Network communication"
         },
         {
@@ -891,20 +891,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-11-22T22:57:47.483103Z",
+      "first_seen_at": "2026-11-29T18:04:23.867211Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.42.0",
+      "release": "v0.43.0",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
-      "risk_score": 282,
+      "risk_score": 407,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "dd4555e6218467277a8f58da76501346c439ed42"
+      "source_commit": "5a2e8b6769236616075ab529e78313c420abe752"
     },
     {
       "artifact_sha256": "a8560711894c30d251392cbaa2fa80b3d09274a13fd9e775323b06f6fe34f631",
@@ -1310,5 +1310,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/46260124102"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/46292840331"
 }

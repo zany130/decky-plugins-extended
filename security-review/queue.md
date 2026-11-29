@@ -1,15 +1,15 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-11-29T12:04:31.221397Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/46260124102
+Generated: `2026-11-29T18:04:23.867211Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/46292840331
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo-Vibe-Control |  / `unavailable` | 1.5.0 / `adda3be351c1` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo2BrightnessFix |  / `unavailable` | 2.0.0 / `596dde0f5811` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGoTDP |  / `unavailable` | 1.6.1 / `2bccb912292b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
-| **CRITICAL** | Muon | 0.5.0.3 / `eb1df3888452` | unavailable | BLOCK | blocked by policy, baseline unavailable |
+| **CRITICAL** | Muon | 0.5.0.4 / `bcf1c7a02c7d` | unavailable | BLOCK | blocked by policy, baseline unavailable |
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Metadata | v0.6.8 / `92e607120d75` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
@@ -22,7 +22,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.98.0 / `638f83dbf25d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.0 / `6fe7a4566e70` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.48.5 / `4431c3c9fa32` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.42.0 / `ffff63ccf63a` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.43.0 / `1ba0c2c8d7c2` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.3.0 / `a8560711894c` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.1 / `887a46b0265d` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
@@ -101,10 +101,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Muon
 
 - Repository: `https://github.com/wtlnetwork/muon`
-- Candidate: `0.5.0.3` — `eb1df3888452825f8712af62caae8bea22056f2c39859389f620f11a5c601c1a`
+- Candidate: `0.5.0.4` — `bcf1c7a02c7ddb6c7b9a2e3a9daf0d04495977f3d763508bb055f69cb7138b6e`
 - Classification: **BLOCK** (risk 1307)
 - Comparison: `baseline_not_found`; reviewer-attention changes: 0
-- First seen: `2026-11-14T21:49:22.253082Z`
+- First seen: `2026-11-29T18:04:23.867211Z`
 - Accepted baseline: unavailable
 - Capability changes: none observed in the comparison model.
 
@@ -270,15 +270,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.42.0` — `ffff63ccf63a711f3fb0519f7b89231bce0d4871c9f1370c926faeed91e46fd2`
-- Classification: **MANUAL\_REVIEW** (risk 282)
+- Candidate: `v0.43.0` — `1ba0c2c8d7c2b1cd865d10f94d0567ae6b51427c7018a8afd108ba805460affb`
+- Classification: **MANUAL\_REVIEW** (risk 407)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-11-22T22:57:47.483103Z`
+- First seen: `2026-11-29T18:04:23.867211Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +13/-1 — **review**
+  - **Network communication:** network destinations +17/-1 — **review**
   - **Persistence and automatic startup:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +1/-0 — **review**
