@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:06:57.349077Z",
+  "generated_at": "2026-12-01T18:05:37.644081Z",
   "item_count": 31,
   "items": [
     {
@@ -841,7 +841,7 @@
       "source_commit": "b9d6ebd9c55dcc160cbdbafd470b766803ca5858"
     },
     {
-      "artifact_sha256": "1ba0c2c8d7c2b1cd865d10f94d0567ae6b51427c7018a8afd108ba805460affb",
+      "artifact_sha256": "828db918229d4a0e599bb4be4aec755f3c4f088f8d386c16d6b084eb6ac8129d",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -863,7 +863,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +17/-1",
+          "summary": "network destinations +19/-1",
           "title": "Network communication"
         },
         {
@@ -891,20 +891,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-11-29T18:04:23.867211Z",
+      "first_seen_at": "2026-12-01T18:05:37.644081Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.43.0",
+      "release": "v0.44.0",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
       "risk_score": 407,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "5a2e8b6769236616075ab529e78313c420abe752"
+      "source_commit": "55e562e7146013e8371f9d65d7e2500c32e378db"
     },
     {
       "artifact_sha256": "a8560711894c30d251392cbaa2fa80b3d09274a13fd9e775323b06f6fe34f631",
@@ -959,35 +959,49 @@
       "source_commit": "cf076247d782fa5516a031bec2f2faf77881af1b"
     },
     {
-      "artifact_sha256": "887a46b0265d86656c8231bcdabebc833d4b407e0c231d8e13aa091fbfd1596b",
+      "artifact_sha256": "dc02807bfc33a35696736ab3d31126e322b98fd57b30f61dd79317b9b904b7cd",
       "baseline_artifact_sha256": "71a7c6d4f53eebbcd86d2d0e7563945bb4154b92edcc68e33af8caa7fde2e8d9",
       "baseline_release": "v3.1.0",
       "changed_capabilities": [
         {
-          "id": "sensitive_data_access",
+          "id": "command_execution",
           "reviewer_attention": true,
-          "status_change": "newly_observed",
-          "summary": "not_observed -> observed; rule profile +1/-0",
-          "title": "Credentials and sensitive data"
+          "status_change": "unchanged",
+          "summary": "rule profile +0/-1",
+          "title": "Command and process execution"
+        },
+        {
+          "id": "network_communication",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "network destinations +2/-0",
+          "title": "Network communication"
+        },
+        {
+          "id": "source_release_integrity",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "source/release difference profile changed (1 count change(s))",
+          "title": "Published release versus source"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-11-02T14:05:32.217451Z",
+      "first_seen_at": "2026-12-01T18:05:37.644081Z",
       "plugin_name": "Deck Shelves",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v3.4.1",
+      "release": "v3.4.2",
       "repository": "https://github.com/santojon/Deck-Shelves",
-      "reviewer_attention_count": 1,
-      "risk_score": 107,
+      "reviewer_attention_count": 3,
+      "risk_score": 44,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "cf85e8e954e303eb318bb259c6754c8491fa4dcd"
+      "source_commit": "4787eec786d172b8aa44cbefd51e63410a96e7c8"
     },
     {
       "artifact_sha256": "474b261586ac6396bf17ddc530f7e8b59e732cb55362def30e45cfef37fb5bdf",
@@ -1310,5 +1324,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/46587568166"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/46709986182"
 }

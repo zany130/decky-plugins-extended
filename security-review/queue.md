@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-01T06:06:57.349077Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/46587568166
+Generated: `2026-12-01T18:05:37.644081Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/46709986182
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -22,9 +22,9 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.100.0 / `960a9366cb39` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.0 / `6fe7a4566e70` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.48.7 / `9b4af7518755` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.43.0 / `1ba0c2c8d7c2` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.44.0 / `828db918229d` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.3.0 / `a8560711894c` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Deck Shelves | v3.4.1 / `887a46b0265d` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky LSFG-VK | v0.14.4 / `a2187926dfb5` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
@@ -270,15 +270,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.43.0` — `1ba0c2c8d7c2b1cd865d10f94d0567ae6b51427c7018a8afd108ba805460affb`
+- Candidate: `v0.44.0` — `828db918229d4a0e599bb4be4aec755f3c4f088f8d386c16d6b084eb6ac8129d`
 - Classification: **MANUAL\_REVIEW** (risk 407)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-11-29T18:04:23.867211Z`
+- First seen: `2026-12-01T18:05:37.644081Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +17/-1 — **review**
+  - **Network communication:** network destinations +19/-1 — **review**
   - **Persistence and automatic startup:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +1/-0 — **review**
@@ -300,13 +300,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Deck Shelves
 
 - Repository: `https://github.com/santojon/Deck-Shelves`
-- Candidate: `v3.4.1` — `887a46b0265d86656c8231bcdabebc833d4b407e0c231d8e13aa091fbfd1596b`
-- Classification: **MANUAL\_REVIEW** (risk 107)
-- Comparison: `compared`; reviewer-attention changes: 1
-- First seen: `2026-11-02T14:05:32.217451Z`
+- Candidate: `v3.4.2` — `dc02807bfc33a35696736ab3d31126e322b98fd57b30f61dd79317b9b904b7cd`
+- Classification: **MANUAL\_REVIEW** (risk 44)
+- Comparison: `compared`; reviewer-attention changes: 3
+- First seen: `2026-12-01T18:05:37.644081Z`
 - Accepted baseline: `v3.1.0` — `71a7c6d4f53eebbcd86d2d0e7563945bb4154b92edcc68e33af8caa7fde2e8d9`
 - Capability changes:
-  - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
+  - **Command and process execution:** rule profile +0/-1 — **review**
+  - **Network communication:** network destinations +2/-0 — **review**
+  - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
 
 ## MagicPods
 
