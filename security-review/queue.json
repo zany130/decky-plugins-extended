@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:04:46.773985Z",
+  "generated_at": "2026-12-05T00:05:56.203989Z",
   "item_count": 31,
   "items": [
     {
@@ -789,7 +789,7 @@
       "source_commit": "8c05481efcb47fbefdabd1ffc7aa58c2466f64f5"
     },
     {
-      "artifact_sha256": "5289c83217b2a32e6894d2b0dadc6ce2bd2e139dd29e1dea9c8889f5dd14dbde",
+      "artifact_sha256": "29477725cb9f8ca6664e92b03527f861699928c3042ce9bd0e1afaa2389a9bde",
       "baseline_artifact_sha256": "4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38",
       "baseline_release": "v1.21.1",
       "changed_capabilities": [
@@ -825,20 +825,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-04T12:04:30.540811Z",
+      "first_seen_at": "2026-12-05T00:05:56.203989Z",
       "plugin_name": "Steamcord",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v1.49.1",
+      "release": "v1.49.2",
       "repository": "https://github.com/Necrosiak/Steamcord",
       "reviewer_attention_count": 4,
       "risk_score": 907,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "aac7e26cf2e4ec289a25317f9c091d1e689bb7af"
+      "source_commit": "ffd134c8fdef4755ed82b099804005653bc72abc"
     },
     {
       "artifact_sha256": "828db918229d4a0e599bb4be4aec755f3c4f088f8d386c16d6b084eb6ac8129d",
@@ -1324,5 +1324,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/47393261843"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/47451532572"
 }
