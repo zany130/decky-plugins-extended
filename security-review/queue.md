@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-07T06:06:31.222491Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/47760826882
+Generated: `2026-12-08T00:08:42.559590Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/47950207155
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -19,9 +19,9 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `220d362e527a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.104.0 / `9e1c146ac0f6` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Unifideck | Release-0.8.0 / `6fe7a4566e70` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.49.4 / `7b6a22fcd319` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.105.0 / `e4467bcf8492` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.49.5 / `a43110fd3d25` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.44.0 / `828db918229d` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.3.0 / `a8560711894c` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -227,15 +227,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.104.0` — `9e1c146ac0f6b807da1216c7b7988c2eee5f0b896368570718feac1aea72f731`
+- Candidate: `panel-de-control-v0.105.0` — `e4467bcf8492619d9478e1d1a05114e6427db9650144f8f4e49c7af615e4228d`
 - Classification: **MANUAL\_REVIEW** (risk 977)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-06T00:05:59.164304Z`
+- First seen: `2026-12-08T00:08:42.559590Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
   - **Native executable code:** native binaries +2/-0 — **review**
-  - **Network communication:** network destinations +40/-0 — **review**
+  - **Network communication:** network destinations +42/-0 — **review**
   - **Persistence and automatic startup:** rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +3/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
@@ -243,23 +243,24 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Unifideck
 
 - Repository: `https://github.com/mubaraknumann/unifideck`
-- Candidate: `Release-0.8.0` — `6fe7a4566e701ada64f3bc90cd148fa4e42e3b23e5cae7361b958032b2e11d20`
-- Classification: **MANUAL\_REVIEW** (risk 2463)
-- Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-11-10T01:01:22.484523Z`
+- Candidate: `Release-0.8.1` — `387663fef88c313319122d2d46fd665699cebaab448d72d8626c792d65b6da9e`
+- Classification: **MANUAL\_REVIEW** (risk 2695)
+- Comparison: `compared`; reviewer-attention changes: 4
+- First seen: `2026-12-08T00:08:42.559590Z`
 - Accepted baseline: `Release-0.7.3` — `dd9943ce6b0c2be3a68644727046f1693ad537b6085c5adaf16b29cf436a0bf7`
 - Capability changes:
-  - **Native executable code:** native binaries +4/-0 — **review**
-  - **Network communication:** network destinations +13/-1 — **review**
-  - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +1/-0 — **review**
+  - **Known vulnerabilities:** not\_observed -\> observed; rule profile +1/-0 — **review**
+  - **Native executable code:** native binaries +18/-0 — **review**
+  - **Network communication:** network destinations +16/-1 — **review**
+  - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +2/-0 — **review**
 
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.49.4` — `7b6a22fcd31945074210a859f31a93f5f6d3465d0e6e613255261ebb15441ca4`
+- Candidate: `v1.49.5` — `a43110fd3d25d7890fa29ea11cc82aa17f0c40002460611991c7ff32bbfa38ca`
 - Classification: **MANUAL\_REVIEW** (risk 907)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-07T06:06:31.222491Z`
+- First seen: `2026-12-08T00:08:42.559590Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +9/-2 — **review**
