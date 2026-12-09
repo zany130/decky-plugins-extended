@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:08:42.559590Z",
+  "generated_at": "2026-12-09T00:08:06.194972Z",
   "item_count": 31,
   "items": [
     {
@@ -656,14 +656,14 @@
       "source_commit": "9e4fb0211c89accebb3c24cec1a823b279d48abc"
     },
     {
-      "artifact_sha256": "220d362e527aa117050e8ae83a5370729b83332f5d01cfb3b5f2a66a6de55e06",
+      "artifact_sha256": "b66ab6f6f305026cb9f68e750c59f71a4f7fafa8b6117bca9a7b74072d8f1f6b",
       "baseline_artifact_sha256": "",
       "baseline_release": "",
       "changed_capabilities": [],
       "comparison_status": "baseline_not_found",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-11-25T16:24:45.330931Z",
+      "first_seen_at": "2026-12-09T00:08:06.194972Z",
       "plugin_name": "MoonDeck",
       "priority": "high",
       "reasons": [
@@ -675,10 +675,10 @@
       "risk_score": 7396,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "820b7de67c6d04fac1da37a62a9a92780578eb7d"
+      "source_commit": "46bfd743febc84bb73b7cfafb0c37493330ee222"
     },
     {
-      "artifact_sha256": "e4467bcf8492619d9478e1d1a05114e6427db9650144f8f4e49c7af615e4228d",
+      "artifact_sha256": "48e5de691928fb3af8778133d0816dd3c12fb2d5502b6d7710a9bca115d5c64f",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -728,20 +728,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-08T00:08:42.559590Z",
+      "first_seen_at": "2026-12-09T00:08:06.194972Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.105.0",
+      "release": "panel-de-control-v0.106.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
-      "risk_score": 977,
+      "risk_score": 1022,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "37adc12fbe0ce5dcdd868a9cf7d1b0f6fd3c1527"
+      "source_commit": "34d04ac6f43a8832384a43cf4a4664845d3c6e6a"
     },
     {
       "artifact_sha256": "387663fef88c313319122d2d46fd665699cebaab448d72d8626c792d65b6da9e",
@@ -914,7 +914,7 @@
       "source_commit": "55e562e7146013e8371f9d65d7e2500c32e378db"
     },
     {
-      "artifact_sha256": "a8560711894c30d251392cbaa2fa80b3d09274a13fd9e775323b06f6fe34f631",
+      "artifact_sha256": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
       "baseline_artifact_sha256": "8bbf5601ea5b9e9865329773f05e7a9a8e8496303a6bb447a7da5a00c61407de",
       "baseline_release": "1.0.1",
       "changed_capabilities": [
@@ -922,7 +922,7 @@
           "id": "command_execution",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "rule profile +2/-0",
+          "summary": "rule profile +3/-0",
           "title": "Command and process execution"
         },
         {
@@ -950,20 +950,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-10-30T17:25:41.727573Z",
+      "first_seen_at": "2026-12-09T00:08:06.194972Z",
       "plugin_name": "Decky Vibrance HDR",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "1.3.0",
+      "release": "1.4.0",
       "repository": "https://github.com/Rayekkk/DeckyVibranceHDR",
       "reviewer_attention_count": 4,
-      "risk_score": 72,
+      "risk_score": 102,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "cf076247d782fa5516a031bec2f2faf77881af1b"
+      "source_commit": "f3670758c161dfc9c782f44d69fe6079751c2359"
     },
     {
       "artifact_sha256": "dc02807bfc33a35696736ab3d31126e322b98fd57b30f61dd79317b9b904b7cd",
@@ -1331,5 +1331,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/47950207155"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48192480141"
 }

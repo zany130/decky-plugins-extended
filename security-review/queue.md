@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-08T00:08:42.559590Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/47950207155
+Generated: `2026-12-09T00:08:06.194972Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48192480141
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -18,12 +18,12 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | MoonDeck | nightly / `220d362e527a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.105.0 / `e4467bcf8492` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | MoonDeck | nightly / `b66ab6f6f305` | unavailable | MANUAL\_REVIEW | baseline unavailable |
+| **HIGH** | Panel de Control | panel-de-control-v0.106.0 / `48e5de691928` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.49.5 / `a43110fd3d25` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.44.0 / `828db918229d` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Vibrance HDR | 1.3.0 / `a8560711894c` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
@@ -217,20 +217,20 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## MoonDeck
 
 - Repository: `https://github.com/FrogTheFrog/moondeck`
-- Candidate: `nightly` — `220d362e527aa117050e8ae83a5370729b83332f5d01cfb3b5f2a66a6de55e06`
+- Candidate: `nightly` — `b66ab6f6f305026cb9f68e750c59f71a4f7fafa8b6117bca9a7b74072d8f1f6b`
 - Classification: **MANUAL\_REVIEW** (risk 7396)
 - Comparison: `baseline_not_found`; reviewer-attention changes: 0
-- First seen: `2026-11-25T16:24:45.330931Z`
+- First seen: `2026-12-09T00:08:06.194972Z`
 - Accepted baseline: unavailable
 - Capability changes: none observed in the comparison model.
 
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.105.0` — `e4467bcf8492619d9478e1d1a05114e6427db9650144f8f4e49c7af615e4228d`
-- Classification: **MANUAL\_REVIEW** (risk 977)
+- Candidate: `panel-de-control-v0.106.0` — `48e5de691928fb3af8778133d0816dd3c12fb2d5502b6d7710a9bca115d5c64f`
+- Classification: **MANUAL\_REVIEW** (risk 1022)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-08T00:08:42.559590Z`
+- First seen: `2026-12-09T00:08:06.194972Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
@@ -287,13 +287,13 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Vibrance HDR
 
 - Repository: `https://github.com/Rayekkk/DeckyVibranceHDR`
-- Candidate: `1.3.0` — `a8560711894c30d251392cbaa2fa80b3d09274a13fd9e775323b06f6fe34f631`
-- Classification: **MANUAL\_REVIEW** (risk 72)
+- Candidate: `1.4.0` — `0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361`
+- Classification: **MANUAL\_REVIEW** (risk 102)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-10-30T17:25:41.727573Z`
+- First seen: `2026-12-09T00:08:06.194972Z`
 - Accepted baseline: `1.0.1` — `8bbf5601ea5b9e9865329773f05e7a9a8e8496303a6bb447a7da5a00c61407de`
 - Capability changes:
-  - **Command and process execution:** rule profile +2/-0 — **review**
+  - **Command and process execution:** rule profile +3/-0 — **review**
   - **Network communication:** network destinations +1/-1 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +0/-1 — **review**
