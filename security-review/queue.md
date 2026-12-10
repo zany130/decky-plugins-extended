@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-09T18:04:44.987008Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48368776908
+Generated: `2026-12-10T12:05:29.904320Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48541422072
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | MoonDeck | nightly / `b66ab6f6f305` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Panel de Control | panel-de-control-v0.106.0 / `48e5de691928` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.49.8 / `ba9ef7babc95` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.49.9 / `ba5876bdb32d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.44.0 / `828db918229d` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -257,10 +257,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.49.8` — `ba9ef7babc95642a22d57c1e82b2ef1c735253f1ce6a5b045b4ff38cba7be5c0`
+- Candidate: `v1.49.9` — `ba5876bdb32ddde493b35882a98e5b538297f6e0a09d7dfedd9aceea4f110823`
 - Classification: **MANUAL\_REVIEW** (risk 907)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-09T18:04:44.987008Z`
+- First seen: `2026-12-10T12:05:29.904320Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +9/-2 — **review**
