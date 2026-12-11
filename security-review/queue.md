@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-11T00:07:11.192440Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48678230526
+Generated: `2026-12-11T18:06:25.047391Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48842733911
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -18,8 +18,8 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | MoonDeck | nightly / `b66ab6f6f305` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.107.0 / `67d85864197d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
+| **HIGH** | Panel de Control | panel-de-control-v0.108.0 / `b0dcae57bb0d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.49.9 / `ba5876bdb32d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.44.0 / `828db918229d` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
@@ -217,20 +217,20 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## MoonDeck
 
 - Repository: `https://github.com/FrogTheFrog/moondeck`
-- Candidate: `nightly` — `b66ab6f6f305026cb9f68e750c59f71a4f7fafa8b6117bca9a7b74072d8f1f6b`
+- Candidate: `nightly` — `214f865c510a32f6981da97b903710d2fcd00efdf8d9f53d347fdb02b813d6da`
 - Classification: **MANUAL\_REVIEW** (risk 7396)
 - Comparison: `baseline_not_found`; reviewer-attention changes: 0
-- First seen: `2026-12-09T00:08:06.194972Z`
+- First seen: `2026-12-11T18:06:25.047391Z`
 - Accepted baseline: unavailable
 - Capability changes: none observed in the comparison model.
 
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.107.0` — `67d85864197dcec665213f90a7aff17fad3a4210274173ba31204a433a0b3ea2`
+- Candidate: `panel-de-control-v0.108.0` — `b0dcae57bb0d97ced17ef934a4aa248495d06ac7b7bc856b43c06b485c5a81b8`
 - Classification: **MANUAL\_REVIEW** (risk 1052)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-11T00:07:11.192440Z`
+- First seen: `2026-12-11T18:06:25.047391Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**

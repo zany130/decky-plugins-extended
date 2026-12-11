@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:07:11.192440Z",
+  "generated_at": "2026-12-11T18:06:25.047391Z",
   "item_count": 31,
   "items": [
     {
@@ -656,14 +656,14 @@
       "source_commit": "9e4fb0211c89accebb3c24cec1a823b279d48abc"
     },
     {
-      "artifact_sha256": "b66ab6f6f305026cb9f68e750c59f71a4f7fafa8b6117bca9a7b74072d8f1f6b",
+      "artifact_sha256": "214f865c510a32f6981da97b903710d2fcd00efdf8d9f53d347fdb02b813d6da",
       "baseline_artifact_sha256": "",
       "baseline_release": "",
       "changed_capabilities": [],
       "comparison_status": "baseline_not_found",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-09T00:08:06.194972Z",
+      "first_seen_at": "2026-12-11T18:06:25.047391Z",
       "plugin_name": "MoonDeck",
       "priority": "high",
       "reasons": [
@@ -675,10 +675,10 @@
       "risk_score": 7396,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "46bfd743febc84bb73b7cfafb0c37493330ee222"
+      "source_commit": "9cb344555b7e5cdbeeeeb7e2d8784b89321f7f04"
     },
     {
-      "artifact_sha256": "67d85864197dcec665213f90a7aff17fad3a4210274173ba31204a433a0b3ea2",
+      "artifact_sha256": "b0dcae57bb0d97ced17ef934a4aa248495d06ac7b7bc856b43c06b485c5a81b8",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -728,20 +728,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-11T00:07:11.192440Z",
+      "first_seen_at": "2026-12-11T18:06:25.047391Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.107.0",
+      "release": "panel-de-control-v0.108.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
       "risk_score": 1052,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "5fd0cc1b28328999219b461e639f7692229bba06"
+      "source_commit": "4935622b9cb0ee2ab83eb79d97a7ef9b3cffd88f"
     },
     {
       "artifact_sha256": "387663fef88c313319122d2d46fd665699cebaab448d72d8626c792d65b6da9e",
@@ -1331,5 +1331,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48678230526"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48842733911"
 }
