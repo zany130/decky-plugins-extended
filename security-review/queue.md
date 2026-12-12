@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-11T18:06:25.047391Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48842733911
+Generated: `2026-12-12T00:06:57.836470Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48902946336
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **CRITICAL** | Muon | 0.5.0.4 / `bcf1c7a02c7d` | unavailable | BLOCK | blocked by policy, baseline unavailable |
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Metadata | v0.7.0 / `063768794797` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Metadata | v0.8.0 / `28f66134d156` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | SDH-Ludusavi | v0.5.3 / `94d7ba3d1e9a` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
@@ -143,16 +143,16 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Metadata
 
 - Repository: `https://github.com/beallio/Decky-Metadata`
-- Candidate: `v0.7.0` — `063768794797c77d783df1425fdbfe410371236d6841346ec49899fe5b841abc`
-- Classification: **MANUAL\_REVIEW** (risk 132)
+- Candidate: `v0.8.0` — `28f66134d15643adb0c94f38bfdae5d9b725b471ca9356e242804026c6101114`
+- Classification: **MANUAL\_REVIEW** (risk 167)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-04T18:04:46.773985Z`
+- First seen: `2026-12-12T00:06:57.836470Z`
 - Accepted baseline: `v0.3.6` — `0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
-  - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
+  - **Native executable code:** not\_observed -\> observed; native binaries +2/-0; rule profile +2/-0 — **review**
   - **Network communication:** network destinations +15/-5 — **review**
-  - **Published release versus source:** not\_observed -\> observed; source/release difference profile changed; rule profile +1/-0 — **review**
+  - **Published release versus source:** not\_observed -\> observed; source/release difference profile changed; rule profile +2/-0 — **review**
 
 ## Decky UI Restored
 

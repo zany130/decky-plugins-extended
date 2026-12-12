@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:06:25.047391Z",
+  "generated_at": "2026-12-12T00:06:57.836470Z",
   "item_count": 31,
   "items": [
     {
@@ -416,7 +416,7 @@
       "source_commit": "2d21d198de1ad4b3a5cf5c4110a282f668aae3d7"
     },
     {
-      "artifact_sha256": "063768794797c77d783df1425fdbfe410371236d6841346ec49899fe5b841abc",
+      "artifact_sha256": "28f66134d15643adb0c94f38bfdae5d9b725b471ca9356e242804026c6101114",
       "baseline_artifact_sha256": "0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5",
       "baseline_release": "v0.3.6",
       "changed_capabilities": [
@@ -431,7 +431,7 @@
           "id": "native_code",
           "reviewer_attention": true,
           "status_change": "newly_observed",
-          "summary": "not_observed -> observed; native binaries +1/-0; rule profile +2/-0",
+          "summary": "not_observed -> observed; native binaries +2/-0; rule profile +2/-0",
           "title": "Native executable code"
         },
         {
@@ -445,27 +445,27 @@
           "id": "source_release_integrity",
           "reviewer_attention": true,
           "status_change": "newly_observed",
-          "summary": "not_observed -> observed; source/release difference profile changed; rule profile +1/-0",
+          "summary": "not_observed -> observed; source/release difference profile changed; rule profile +2/-0",
           "title": "Published release versus source"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-04T18:04:46.773985Z",
+      "first_seen_at": "2026-12-12T00:06:57.836470Z",
       "plugin_name": "Decky Metadata",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.7.0",
+      "release": "v0.8.0",
       "repository": "https://github.com/beallio/Decky-Metadata",
       "reviewer_attention_count": 4,
-      "risk_score": 132,
+      "risk_score": 167,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "64deec6069bb9943bf123766ea6664bbb23c290a"
+      "source_commit": "5e7fef3407f25fcd6f9f9536b87c3892814a6fc0"
     },
     {
       "artifact_sha256": "a8eacfa7a177187ed3be5ba45e1ef6db5dec32221e45a7fe931916feede09617",
@@ -1331,5 +1331,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48842733911"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48902946336"
 }
