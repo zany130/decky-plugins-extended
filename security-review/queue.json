@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:06:57.836470Z",
+  "generated_at": "2026-12-12T12:04:53.195824Z",
   "item_count": 31,
   "items": [
     {
@@ -848,7 +848,7 @@
       "source_commit": "c2ce470c6507c5677e440f62b3052cac3679ad60"
     },
     {
-      "artifact_sha256": "828db918229d4a0e599bb4be4aec755f3c4f088f8d386c16d6b084eb6ac8129d",
+      "artifact_sha256": "535585abcfbff13faca197b53f4bffa912b1ce333ef17143128e05c73b082526",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -870,7 +870,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +19/-1",
+          "summary": "network destinations +29/-1",
           "title": "Network communication"
         },
         {
@@ -898,20 +898,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-01T18:05:37.644081Z",
+      "first_seen_at": "2026-12-12T12:04:53.195824Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.44.0",
+      "release": "v0.46.0",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
-      "risk_score": 407,
+      "risk_score": 317,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "55e562e7146013e8371f9d65d7e2500c32e378db"
+      "source_commit": "4585ee8536cb055351135b29e9ad41646315f72d"
     },
     {
       "artifact_sha256": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
@@ -1331,5 +1331,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48902946336"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48971801367"
 }

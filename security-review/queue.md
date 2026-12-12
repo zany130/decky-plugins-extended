@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-12T00:06:57.836470Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48902946336
+Generated: `2026-12-12T12:04:53.195824Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48971801367
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.108.0 / `b0dcae57bb0d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.49.9 / `ba5876bdb32d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.44.0 / `828db918229d` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.46.0 / `535585abcfbf` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
@@ -271,15 +271,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.44.0` — `828db918229d4a0e599bb4be4aec755f3c4f088f8d386c16d6b084eb6ac8129d`
-- Classification: **MANUAL\_REVIEW** (risk 407)
+- Candidate: `v0.46.0` — `535585abcfbff13faca197b53f4bffa912b1ce333ef17143128e05c73b082526`
+- Classification: **MANUAL\_REVIEW** (risk 317)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-01T18:05:37.644081Z`
+- First seen: `2026-12-12T12:04:53.195824Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +19/-1 — **review**
+  - **Network communication:** network destinations +29/-1 — **review**
   - **Persistence and automatic startup:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +1/-0 — **review**
