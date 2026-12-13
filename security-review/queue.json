@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:04:53.195824Z",
+  "generated_at": "2026-12-13T18:04:35.363979Z",
   "item_count": 31,
   "items": [
     {
@@ -376,6 +376,44 @@
       "same_artifact": false,
       "scanner_failures": [],
       "source_commit": ""
+    },
+    {
+      "artifact_sha256": "0709f3c7e5a4c5f2cf0ff94bd5ba480388ecb867715d902f64870f26f146f8d3",
+      "baseline_artifact_sha256": "1d8a520b499bb365dfb9ca87b03aaa0ba1afb4f57a6b1fc3b7b6183b5b53399e",
+      "baseline_release": "v3.3.0",
+      "changed_capabilities": [
+        {
+          "id": "command_execution",
+          "reviewer_attention": true,
+          "status_change": "no_longer_observed",
+          "summary": "observed -> not_observed; rule profile +0/-1",
+          "title": "Command and process execution"
+        },
+        {
+          "id": "network_communication",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "network destinations +0/-9",
+          "title": "Network communication"
+        }
+      ],
+      "comparison_status": "compared",
+      "error_count": 0,
+      "final_classification": "PASS_WITH_WARNINGS",
+      "first_seen_at": "2026-12-13T18:04:35.363979Z",
+      "plugin_name": "PlayTime",
+      "priority": "high",
+      "reasons": [
+        "new_artifact",
+        "security_delta"
+      ],
+      "release": "v3.3.4",
+      "repository": "https://github.com/0u73r-h34v3n/SDH-PlayTime",
+      "reviewer_attention_count": 2,
+      "risk_score": 7,
+      "same_artifact": false,
+      "scanner_failures": [],
+      "source_commit": "e721cc4d36be514a9fecf3b9a3d8adc419f7028c"
     },
     {
       "artifact_sha256": "6777682fca5e7f157baab257c96669cafa5483d362b393730b27bc61baa78ece",
@@ -848,7 +886,7 @@
       "source_commit": "c2ce470c6507c5677e440f62b3052cac3679ad60"
     },
     {
-      "artifact_sha256": "535585abcfbff13faca197b53f4bffa912b1ce333ef17143128e05c73b082526",
+      "artifact_sha256": "02e8ca930c86f71eca88107524d5d314b21219d91cbf8294ffb456a5850613eb",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -870,7 +908,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +29/-1",
+          "summary": "network destinations +33/-1",
           "title": "Network communication"
         },
         {
@@ -898,20 +936,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-12T12:04:53.195824Z",
+      "first_seen_at": "2026-12-13T18:04:35.363979Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.46.0",
+      "release": "v0.47.0",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
-      "risk_score": 317,
+      "risk_score": 392,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "4585ee8536cb055351135b29e9ad41646315f72d"
+      "source_commit": "071bc12a56b5872a69d32bc706ee2a7507e9829c"
     },
     {
       "artifact_sha256": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
@@ -1154,28 +1192,6 @@
       "source_commit": "2a6184cde761971b190511f86b2f9f14fa43ee81"
     },
     {
-      "artifact_sha256": "9de2807d891cb65191e427f57c4073d458b812a7d2835b3dc426cb0bf474749e",
-      "baseline_artifact_sha256": "1d8a520b499bb365dfb9ca87b03aaa0ba1afb4f57a6b1fc3b7b6183b5b53399e",
-      "baseline_release": "v3.3.0",
-      "changed_capabilities": [],
-      "comparison_status": "compared",
-      "error_count": 0,
-      "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-10-22T21:04:31.357640Z",
-      "plugin_name": "PlayTime",
-      "priority": "normal",
-      "reasons": [
-        "new_artifact"
-      ],
-      "release": "v3.3.2",
-      "repository": "https://github.com/0u73r-h34v3n/SDH-PlayTime",
-      "reviewer_attention_count": 0,
-      "risk_score": 37,
-      "same_artifact": false,
-      "scanner_failures": [],
-      "source_commit": "7f3a038ffca0ea2306b6f8765fd243115c288c89"
-    },
-    {
       "artifact_sha256": "ea0668db836be91bd51ca64393f92e8146711dd0b9be7e3cac395581d8a46302",
       "baseline_artifact_sha256": "f5a6fd3600165ec6791b0c47d8eb8cbb657bb2de6d891a0e57490a4cf5794844",
       "baseline_release": "20260530153903",
@@ -1331,5 +1347,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/48971801367"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49144144184"
 }

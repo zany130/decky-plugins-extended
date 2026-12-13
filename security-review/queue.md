@@ -1,8 +1,8 @@
 # Security Review Queue
 
-Pending artifacts: **31** — critical 5, high 18, normal 8.
-Generated: `2026-12-12T12:04:53.195824Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/48971801367
+Pending artifacts: **31** — critical 5, high 19, normal 7.
+Generated: `2026-12-13T18:04:35.363979Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49144144184
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **CRITICAL** | https://github.com/Rayekkk/LeGoTDP |  / `unavailable` | 1.6.1 / `2bccb912292b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | Muon | 0.5.0.4 / `bcf1c7a02c7d` | unavailable | BLOCK | blocked by policy, baseline unavailable |
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
+| **HIGH** | PlayTime | v3.3.4 / `0709f3c7e5a4` | v3.3.0 / `1d8a520b499b` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Metadata | v0.8.0 / `28f66134d156` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
@@ -22,14 +23,13 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.108.0 / `b0dcae57bb0d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.49.9 / `ba5876bdb32d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.46.0 / `535585abcfbf` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky LSFG-VK | v0.14.4 / `a2187926dfb5` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | Decky Notifications | 1.0 / `c48de9ce7a8b` | unavailable | PASS\_WITH\_WARNINGS | baseline unavailable |
-| **NORMAL** | PlayTime | v3.3.2 / `9de2807d891c` | v3.3.0 / `1d8a520b499b` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Game Sync | 20261117135440 / `ea0668db836b` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | ProtonDB Badges | v1.4.1 / `622d71d30075` | v1.3.3 / `0cbf5948ca5a` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Docky | v1.4.15 / `605a4b85b574` | v1.4.8 / `6fa09e2dbfa7` | MANUAL\_REVIEW | new artifact |
@@ -127,6 +127,18 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
   - **Privileged and system-level access:** not\_observed -\> unknown — **review**
   - **Credentials and sensitive data:** not\_observed -\> unknown — **review**
   - **Published release versus source:** observed -\> unknown; source/release difference profile changed; rule profile +0/-1 — **review**
+
+## PlayTime
+
+- Repository: `https://github.com/0u73r-h34v3n/SDH-PlayTime`
+- Candidate: `v3.3.4` — `0709f3c7e5a4c5f2cf0ff94bd5ba480388ecb867715d902f64870f26f146f8d3`
+- Classification: **PASS\_WITH\_WARNINGS** (risk 7)
+- Comparison: `compared`; reviewer-attention changes: 2
+- First seen: `2026-12-13T18:04:35.363979Z`
+- Accepted baseline: `v3.3.0` — `1d8a520b499bb365dfb9ca87b03aaa0ba1afb4f57a6b1fc3b7b6183b5b53399e`
+- Capability changes:
+  - **Command and process execution:** observed -\> not\_observed; rule profile +0/-1 — **review**
+  - **Network communication:** network destinations +0/-9 — **review**
 
 ## steam-achievements
 
@@ -271,15 +283,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.46.0` — `535585abcfbff13faca197b53f4bffa912b1ce333ef17143128e05c73b082526`
-- Classification: **MANUAL\_REVIEW** (risk 317)
+- Candidate: `v0.47.0` — `02e8ca930c86f71eca88107524d5d314b21219d91cbf8294ffb456a5850613eb`
+- Classification: **MANUAL\_REVIEW** (risk 392)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-12T12:04:53.195824Z`
+- First seen: `2026-12-13T18:04:35.363979Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +29/-1 — **review**
+  - **Network communication:** network destinations +33/-1 — **review**
   - **Persistence and automatic startup:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +1/-0 — **review**
@@ -356,16 +368,6 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 - Comparison: `baseline_not_found`; reviewer-attention changes: 0
 - First seen: `2026-08-09T01:07:41.070060Z`
 - Accepted baseline: unavailable
-- Capability changes: none observed in the comparison model.
-
-## PlayTime
-
-- Repository: `https://github.com/0u73r-h34v3n/SDH-PlayTime`
-- Candidate: `v3.3.2` — `9de2807d891cb65191e427f57c4073d458b812a7d2835b3dc426cb0bf474749e`
-- Classification: **MANUAL\_REVIEW** (risk 37)
-- Comparison: `compared`; reviewer-attention changes: 0
-- First seen: `2026-10-22T21:04:31.357640Z`
-- Accepted baseline: `v3.3.0` — `1d8a520b499bb365dfb9ca87b03aaa0ba1afb4f57a6b1fc3b7b6183b5b53399e`
 - Capability changes: none observed in the comparison model.
 
 ## Game Sync
