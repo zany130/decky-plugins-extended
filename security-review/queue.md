@@ -1,12 +1,11 @@
 # Security Review Queue
 
-Pending artifacts: **32** — critical 6, high 19, normal 7.
-Generated: `2026-12-14T06:07:43.937642Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49224108841
+Pending artifacts: **32** — critical 5, high 20, normal 7.
+Generated: `2026-12-14T12:05:12.846488Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49281617362
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
-| **CRITICAL** | Prysm | v0.2.1 / `283893f98b4c` | v0.2.0 / `516ada5cf2b9` | AUDIT\_ERROR | audit error, new artifact, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo-Vibe-Control |  / `unavailable` | 1.5.0 / `adda3be351c1` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo2BrightnessFix |  / `unavailable` | 2.0.0 / `596dde0f5811` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGoTDP |  / `unavailable` | 1.6.1 / `2bccb912292b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
@@ -22,8 +21,9 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Panel de Control | panel-de-control-v0.109.1 / `e11d07a8821c` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Prysm | v0.2.1 / `e4c218f3be5a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.49.9 / `ba5876bdb32d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.49.10 / `b0ee16929faa` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -38,23 +38,6 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **NORMAL** | 16:10 Fixes | v0.1.18 / `165fe644b442` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
-
-## Prysm
-
-- Repository: `https://github.com/hostsrc/decky-prysm`
-- Candidate: `v0.2.1` — `283893f98b4c72740c15069f46b16726f8661b17fc4540eace20afb810e33dea`
-- Classification: **AUDIT\_ERROR** (risk 0)
-- Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-14T06:07:43.937642Z`
-- Accepted baseline: `v0.2.0` — `516ada5cf2b9a6463eba8defbba0d1a1213b7a7a5e5dc63f0013a1429adf88eb`
-- Scanner coverage issues: semgrep: `failed`, source-artifact-diff: `failed`, trivy: `failed`
-- Capability changes:
-  - **Known vulnerabilities:** observed -\> unknown; rule profile +0/-4 — **review**
-  - **Native executable code:** rule profile +0/-1 — **review**
-  - **Network communication:** network destinations +1/-1 — **review**
-  - **Persistence and automatic startup:** not\_observed -\> unknown — **review**
-  - **Credentials and sensitive data:** not\_observed -\> unknown — **review**
-  - **Published release versus source:** observed -\> unknown; source/release difference profile changed; rule profile +0/-1 — **review**
 
 ## https://github.com/Rayekkk/LeGo-Vibe-Control
 
@@ -270,6 +253,18 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +3/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
 
+## Prysm
+
+- Repository: `https://github.com/hostsrc/decky-prysm`
+- Candidate: `v0.2.1` — `e4c218f3be5adb1fd084bbd53fa1ee02718d490385db6e1ea266de5300f4a0ad`
+- Classification: **MANUAL\_REVIEW** (risk 131)
+- Comparison: `compared`; reviewer-attention changes: 2
+- First seen: `2026-12-14T12:05:12.846488Z`
+- Accepted baseline: `v0.2.0` — `516ada5cf2b9a6463eba8defbba0d1a1213b7a7a5e5dc63f0013a1429adf88eb`
+- Capability changes:
+  - **Known vulnerabilities:** rule profile +4/-0 — **review**
+  - **Network communication:** network destinations +1/-1 — **review**
+
 ## Unifideck
 
 - Repository: `https://github.com/mubaraknumann/unifideck`
@@ -287,10 +282,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.49.9` — `ba5876bdb32ddde493b35882a98e5b538297f6e0a09d7dfedd9aceea4f110823`
+- Candidate: `v1.49.10` — `b0ee16929faa677ed97d67ea8ae87722ef314206b0741865fc0c2e08deba2be4`
 - Classification: **MANUAL\_REVIEW** (risk 907)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-10T12:05:29.904320Z`
+- First seen: `2026-12-14T12:05:12.846488Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +9/-2 — **review**
