@@ -1,11 +1,12 @@
 # Security Review Queue
 
-Pending artifacts: **31** — critical 5, high 19, normal 7.
-Generated: `2026-12-14T00:07:25.818608Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49182540208
+Pending artifacts: **32** — critical 6, high 19, normal 7.
+Generated: `2026-12-14T06:07:43.937642Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49224108841
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
+| **CRITICAL** | Prysm | v0.2.1 / `283893f98b4c` | v0.2.0 / `516ada5cf2b9` | AUDIT\_ERROR | audit error, new artifact, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo-Vibe-Control |  / `unavailable` | 1.5.0 / `adda3be351c1` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo2BrightnessFix |  / `unavailable` | 2.0.0 / `596dde0f5811` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGoTDP |  / `unavailable` | 1.6.1 / `2bccb912292b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
@@ -37,6 +38,23 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **NORMAL** | 16:10 Fixes | v0.1.18 / `165fe644b442` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
+
+## Prysm
+
+- Repository: `https://github.com/hostsrc/decky-prysm`
+- Candidate: `v0.2.1` — `283893f98b4c72740c15069f46b16726f8661b17fc4540eace20afb810e33dea`
+- Classification: **AUDIT\_ERROR** (risk 0)
+- Comparison: `compared`; reviewer-attention changes: 6
+- First seen: `2026-12-14T06:07:43.937642Z`
+- Accepted baseline: `v0.2.0` — `516ada5cf2b9a6463eba8defbba0d1a1213b7a7a5e5dc63f0013a1429adf88eb`
+- Scanner coverage issues: semgrep: `failed`, source-artifact-diff: `failed`, trivy: `failed`
+- Capability changes:
+  - **Known vulnerabilities:** observed -\> unknown; rule profile +0/-4 — **review**
+  - **Native executable code:** rule profile +0/-1 — **review**
+  - **Network communication:** network destinations +1/-1 — **review**
+  - **Persistence and automatic startup:** not\_observed -\> unknown — **review**
+  - **Credentials and sensitive data:** not\_observed -\> unknown — **review**
+  - **Published release versus source:** observed -\> unknown; source/release difference profile changed; rule profile +0/-1 — **review**
 
 ## https://github.com/Rayekkk/LeGo-Vibe-Control
 

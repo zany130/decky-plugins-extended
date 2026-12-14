@@ -1,7 +1,87 @@
 {
-  "generated_at": "2026-12-14T00:07:25.818608Z",
-  "item_count": 31,
+  "generated_at": "2026-12-14T06:07:43.937642Z",
+  "item_count": 32,
   "items": [
+    {
+      "artifact_sha256": "283893f98b4c72740c15069f46b16726f8661b17fc4540eace20afb810e33dea",
+      "baseline_artifact_sha256": "516ada5cf2b9a6463eba8defbba0d1a1213b7a7a5e5dc63f0013a1429adf88eb",
+      "baseline_release": "v0.2.0",
+      "changed_capabilities": [
+        {
+          "id": "known_vulnerabilities",
+          "reviewer_attention": true,
+          "status_change": "coverage_became_unknown",
+          "summary": "observed -> unknown; rule profile +0/-4",
+          "title": "Known vulnerabilities"
+        },
+        {
+          "id": "native_code",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "rule profile +0/-1",
+          "title": "Native executable code"
+        },
+        {
+          "id": "network_communication",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "network destinations +1/-1",
+          "title": "Network communication"
+        },
+        {
+          "id": "persistence",
+          "reviewer_attention": true,
+          "status_change": "coverage_became_unknown",
+          "summary": "not_observed -> unknown",
+          "title": "Persistence and automatic startup"
+        },
+        {
+          "id": "sensitive_data_access",
+          "reviewer_attention": true,
+          "status_change": "coverage_became_unknown",
+          "summary": "not_observed -> unknown",
+          "title": "Credentials and sensitive data"
+        },
+        {
+          "id": "source_release_integrity",
+          "reviewer_attention": true,
+          "status_change": "coverage_became_unknown",
+          "summary": "observed -> unknown; source/release difference profile changed; rule profile +0/-1",
+          "title": "Published release versus source"
+        }
+      ],
+      "comparison_status": "compared",
+      "error_count": 0,
+      "final_classification": "AUDIT_ERROR",
+      "first_seen_at": "2026-12-14T06:07:43.937642Z",
+      "plugin_name": "Prysm",
+      "priority": "critical",
+      "reasons": [
+        "audit_error",
+        "new_artifact",
+        "security_delta"
+      ],
+      "release": "v0.2.1",
+      "repository": "https://github.com/hostsrc/decky-prysm",
+      "reviewer_attention_count": 6,
+      "risk_score": 0,
+      "same_artifact": false,
+      "scanner_failures": [
+        {
+          "name": "semgrep",
+          "status": "failed"
+        },
+        {
+          "name": "source-artifact-diff",
+          "status": "failed"
+        },
+        {
+          "name": "trivy",
+          "status": "failed"
+        }
+      ],
+      "source_commit": "d59cde8f707ccfa8511256d5fece5746a9612b72"
+    },
     {
       "artifact_sha256": "",
       "baseline_artifact_sha256": "adda3be351c14d1c8899fb0997565aa67e7439b988112340fad707cfe6be28b7",
@@ -1347,5 +1427,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49182540208"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49224108841"
 }
