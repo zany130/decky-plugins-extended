@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **31** — critical 5, high 19, normal 7.
-Generated: `2026-12-13T18:04:35.363979Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49144144184
+Generated: `2026-12-14T00:07:25.818608Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49182540208
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.108.0 / `b0dcae57bb0d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.109.1 / `e11d07a8821c` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.49.9 / `ba5876bdb32d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
@@ -239,10 +239,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.108.0` — `b0dcae57bb0d97ced17ef934a4aa248495d06ac7b7bc856b43c06b485c5a81b8`
-- Classification: **MANUAL\_REVIEW** (risk 1052)
+- Candidate: `panel-de-control-v0.109.1` — `e11d07a8821caae87790a9750a59c451b18d76f774f96e125359a45f6ecb41de`
+- Classification: **MANUAL\_REVIEW** (risk 1067)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-11T18:06:25.047391Z`
+- First seen: `2026-12-14T00:07:25.818608Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
