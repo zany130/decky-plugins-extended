@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **32** — critical 5, high 20, normal 7.
-Generated: `2026-12-15T00:07:08.407171Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49425531468
+Generated: `2026-12-15T06:05:57.175976Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49476001435
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Panel de Control | panel-de-control-v0.109.2 / `a3ea52e46f34` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Prysm | v0.3.0 / `f44a562c084f` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.49.11 / `7cc1b29a695d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
@@ -256,15 +256,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Prysm
 
 - Repository: `https://github.com/hostsrc/decky-prysm`
-- Candidate: `v0.3.0` — `f44a562c084f421a2377c5a320a9d1223202f5bf35f0ea8bdd2ff9f1a42068ad`
-- Classification: **MANUAL\_REVIEW** (risk 151)
+- Candidate: `v0.4.0` — `d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4`
+- Classification: **MANUAL\_REVIEW** (risk 156)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-15T00:07:08.407171Z`
+- First seen: `2026-12-15T06:05:57.175976Z`
 - Accepted baseline: `v0.2.0` — `516ada5cf2b9a6463eba8defbba0d1a1213b7a7a5e5dc63f0013a1429adf88eb`
 - Capability changes:
   - **Known vulnerabilities:** rule profile +4/-0 — **review**
   - **Native executable code:** native binaries +2/-0 — **review**
-  - **Network communication:** network destinations +7/-3 — **review**
+  - **Network communication:** network destinations +8/-3 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
 
 ## Unifideck

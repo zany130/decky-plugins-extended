@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:07:08.407171Z",
+  "generated_at": "2026-12-15T06:05:57.175976Z",
   "item_count": 32,
   "items": [
     {
@@ -782,7 +782,7 @@
       "source_commit": "2c9e67f97bd9e01036801908e83125821e9e962f"
     },
     {
-      "artifact_sha256": "f44a562c084f421a2377c5a320a9d1223202f5bf35f0ea8bdd2ff9f1a42068ad",
+      "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
       "baseline_artifact_sha256": "516ada5cf2b9a6463eba8defbba0d1a1213b7a7a5e5dc63f0013a1429adf88eb",
       "baseline_release": "v0.2.0",
       "changed_capabilities": [
@@ -804,7 +804,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +7/-3",
+          "summary": "network destinations +8/-3",
           "title": "Network communication"
         },
         {
@@ -818,20 +818,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-15T00:07:08.407171Z",
+      "first_seen_at": "2026-12-15T06:05:57.175976Z",
       "plugin_name": "Prysm",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.3.0",
+      "release": "v0.4.0",
       "repository": "https://github.com/hostsrc/decky-prysm",
       "reviewer_attention_count": 4,
-      "risk_score": 151,
+      "risk_score": 156,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "10facd33ecc6b031daa30cff99064206de348aba"
+      "source_commit": "6bd89f833d513de031255775c52038e6dc9a86f2"
     },
     {
       "artifact_sha256": "387663fef88c313319122d2d46fd665699cebaab448d72d8626c792d65b6da9e",
@@ -1399,5 +1399,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49425531468"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49476001435"
 }
