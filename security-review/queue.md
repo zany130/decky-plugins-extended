@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **32** — critical 5, high 20, normal 7.
-Generated: `2026-12-15T06:05:57.175976Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49476001435
+Generated: `2026-12-16T00:08:16.246984Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/49679858765
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,16 +20,16 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.109.2 / `a3ea52e46f34` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.110.0 / `4c2835046c0d` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.49.11 / `7cc1b29a695d` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.49.12 / `827c0f7cd7b7` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky LSFG-VK | v0.14.4 / `a2187926dfb5` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
+| **HIGH** | Decky LSFG-VK | v0.15.0 / `bced86f286f6` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | Decky Notifications | 1.0 / `c48de9ce7a8b` | unavailable | PASS\_WITH\_WARNINGS | baseline unavailable |
 | **NORMAL** | Game Sync | 20261117135440 / `ea0668db836b` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | ProtonDB Badges | v1.4.1 / `622d71d30075` | v1.3.3 / `0cbf5948ca5a` | PASS\_WITH\_WARNINGS | new artifact |
@@ -240,15 +240,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.109.2` — `a3ea52e46f3432ec086e6c22800fa98f8cb4e1435569af5618d9f44d0cc19ea9`
-- Classification: **MANUAL\_REVIEW** (risk 1067)
+- Candidate: `panel-de-control-v0.110.0` — `4c2835046c0d232587ffb3060207f898123a3bf558644a6cfaf2133b9d434f0d`
+- Classification: **MANUAL\_REVIEW** (risk 1072)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-14T18:05:24.137321Z`
+- First seen: `2026-12-16T00:08:16.246984Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
   - **Native executable code:** native binaries +2/-0 — **review**
-  - **Network communication:** network destinations +42/-0 — **review**
+  - **Network communication:** network destinations +43/-0 — **review**
   - **Persistence and automatic startup:** rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +3/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
@@ -284,10 +284,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.49.11` — `7cc1b29a695d163ef4bea4d3a80b70d593b0e3ebdb07fdcc53eba03c2c4d3177`
+- Candidate: `v1.49.12` — `827c0f7cd7b7e8ffe6a55799b5a8a2aaaed164747f2fc658be32bbf2b110f7b6`
 - Classification: **MANUAL\_REVIEW** (risk 907)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-14T18:05:24.137321Z`
+- First seen: `2026-12-16T00:08:16.246984Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +9/-2 — **review**
@@ -365,14 +365,14 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky LSFG-VK
 
 - Repository: `https://github.com/xXJSONDeruloXx/decky-lsfg-vk`
-- Candidate: `v0.14.4` — `a2187926dfb53e1813fa786d6e12a1d078638aa27153061389b755806e97338f`
+- Candidate: `v0.15.0` — `bced86f286f6d69d5d1cac2c908a891ef46209f1b10046794f8e3529b4cc6be6`
 - Classification: **PASS\_WITH\_WARNINGS** (risk 12)
 - Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-10-22T21:04:31.357640Z`
+- First seen: `2026-12-16T00:08:16.246984Z`
 - Accepted baseline: `v0.12.8` — `322f6eec21a489ef9f12938ea2ec4e43c234093876f95b7245fbd260f882ce9c`
 - Capability changes:
   - **Native executable code:** observed -\> not\_observed; native binaries +0/-1; rule profile +0/-2 — **review**
-  - **Network communication:** network destinations +2/-1 — **review**
+  - **Network communication:** network destinations +4/-1 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +0/-1 — **review**
 
 ## Decky Notifications

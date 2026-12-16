@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:05:57.175976Z",
+  "generated_at": "2026-12-16T00:08:16.246984Z",
   "item_count": 32,
   "items": [
     {
@@ -716,7 +716,7 @@
       "source_commit": "9cb344555b7e5cdbeeeeb7e2d8784b89321f7f04"
     },
     {
-      "artifact_sha256": "a3ea52e46f3432ec086e6c22800fa98f8cb4e1435569af5618d9f44d0cc19ea9",
+      "artifact_sha256": "4c2835046c0d232587ffb3060207f898123a3bf558644a6cfaf2133b9d434f0d",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -738,7 +738,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +42/-0",
+          "summary": "network destinations +43/-0",
           "title": "Network communication"
         },
         {
@@ -766,20 +766,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-14T18:05:24.137321Z",
+      "first_seen_at": "2026-12-16T00:08:16.246984Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.109.2",
+      "release": "panel-de-control-v0.110.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
-      "risk_score": 1067,
+      "risk_score": 1072,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "2c9e67f97bd9e01036801908e83125821e9e962f"
+      "source_commit": "2c9d902a9df84025048938e4e0392160c578c3cf"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -886,7 +886,7 @@
       "source_commit": "8c05481efcb47fbefdabd1ffc7aa58c2466f64f5"
     },
     {
-      "artifact_sha256": "7cc1b29a695d163ef4bea4d3a80b70d593b0e3ebdb07fdcc53eba03c2c4d3177",
+      "artifact_sha256": "827c0f7cd7b7e8ffe6a55799b5a8a2aaaed164747f2fc658be32bbf2b110f7b6",
       "baseline_artifact_sha256": "4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38",
       "baseline_release": "v1.21.1",
       "changed_capabilities": [
@@ -922,20 +922,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-14T18:05:24.137321Z",
+      "first_seen_at": "2026-12-16T00:08:16.246984Z",
       "plugin_name": "Steamcord",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v1.49.11",
+      "release": "v1.49.12",
       "repository": "https://github.com/Necrosiak/Steamcord",
       "reviewer_attention_count": 4,
       "risk_score": 907,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "d53b0ee9d20e3a8fef0e3a8a36a321ac34d7417c"
+      "source_commit": "1c7d8d868a7ead3e299091c97300d2e966164b57"
     },
     {
       "artifact_sha256": "02e8ca930c86f71eca88107524d5d314b21219d91cbf8294ffb456a5850613eb",
@@ -1177,7 +1177,7 @@
       "source_commit": "cae92029e587a3d948493dc298312f844e9eb49f"
     },
     {
-      "artifact_sha256": "a2187926dfb53e1813fa786d6e12a1d078638aa27153061389b755806e97338f",
+      "artifact_sha256": "bced86f286f6d69d5d1cac2c908a891ef46209f1b10046794f8e3529b4cc6be6",
       "baseline_artifact_sha256": "322f6eec21a489ef9f12938ea2ec4e43c234093876f95b7245fbd260f882ce9c",
       "baseline_release": "v0.12.8",
       "changed_capabilities": [
@@ -1192,7 +1192,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +2/-1",
+          "summary": "network destinations +4/-1",
           "title": "Network communication"
         },
         {
@@ -1206,20 +1206,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "PASS_WITH_WARNINGS",
-      "first_seen_at": "2026-10-22T21:04:31.357640Z",
+      "first_seen_at": "2026-12-16T00:08:16.246984Z",
       "plugin_name": "Decky LSFG-VK",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.14.4",
+      "release": "v0.15.0",
       "repository": "https://github.com/xXJSONDeruloXx/decky-lsfg-vk",
       "reviewer_attention_count": 3,
       "risk_score": 12,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "e744826869cdf8711373a9a655e423fd8e79e654"
+      "source_commit": "14871d940230b798ca6b14063b242bb087ef085b"
     },
     {
       "artifact_sha256": "c48de9ce7a8b8d5fedf97c9b8d1062b77d1868a798e5e307f6092c9097006b93",
@@ -1399,5 +1399,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49476001435"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/49679858765"
 }
