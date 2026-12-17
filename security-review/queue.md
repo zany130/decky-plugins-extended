@@ -1,8 +1,8 @@
 # Security Review Queue
 
-Pending artifacts: **32** — critical 5, high 20, normal 7.
-Generated: `2026-12-17T12:05:00.635501Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50048009319
+Pending artifacts: **33** — critical 5, high 20, normal 8.
+Generated: `2026-12-17T18:05:16.325438Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50120788234
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.111.0 / `39d95e94ed13` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.113.0 / `56d5f60ba0a5` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.51.1 / `7477aee8ced5` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
@@ -31,11 +31,12 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky LSFG-VK | v0.15.0 / `bced86f286f6` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | Decky Notifications | 1.0 / `c48de9ce7a8b` | unavailable | PASS\_WITH\_WARNINGS | baseline unavailable |
-| **NORMAL** | Game Sync | 20261117135440 / `ea0668db836b` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
+| **NORMAL** | Game Sync | 20261217151931 / `37c4b16ac4eb` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | ProtonDB Badges | v1.4.1 / `622d71d30075` | v1.3.3 / `0cbf5948ca5a` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Docky | v1.4.15 / `605a4b85b574` | v1.4.8 / `6fa09e2dbfa7` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | vpn-deck | v3.0.0 / `58614ab76694` | v2.3.0 / `27936a0a8228` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | 16:10 Fixes | v0.1.18 / `165fe644b442` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact |
+| **NORMAL** | CheatDeck | v2.1.0 / `7100e9cf75b0` | v2.0.0 / `32e2931f9ca8` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
 
@@ -240,18 +241,18 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.111.0` — `39d95e94ed13d0f0c09d4193b0385321fc8f799da1c45c57f0baf44fefd750b9`
-- Classification: **MANUAL\_REVIEW** (risk 1087)
+- Candidate: `panel-de-control-v0.113.0` — `56d5f60ba0a5eb33ca82c50ae5fe10b55fb1dedd1012761326879350ff09e89f`
+- Classification: **MANUAL\_REVIEW** (risk 1117)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-17T00:06:47.971349Z`
+- First seen: `2026-12-17T18:05:16.325438Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
   - **Native executable code:** native binaries +2/-0 — **review**
-  - **Network communication:** network destinations +44/-0 — **review**
+  - **Network communication:** network destinations +45/-0 — **review**
   - **Persistence and automatic startup:** rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +3/-0 — **review**
-  - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
+  - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +1/-0 — **review**
 
 ## Prysm
 
@@ -388,10 +389,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Game Sync
 
 - Repository: `https://github.com/AkazaRenn/SDH-GameSync`
-- Candidate: `20261117135440` — `ea0668db836be91bd51ca64393f92e8146711dd0b9be7e3cac395581d8a46302`
+- Candidate: `20261217151931` — `37c4b16ac4ebde37c0ac0a474295eb974bc993e12632baac26ffacfc667bdd38`
 - Classification: **PASS\_WITH\_WARNINGS** (risk 12)
 - Comparison: `compared`; reviewer-attention changes: 0
-- First seen: `2026-11-17T15:06:41.268346Z`
+- First seen: `2026-12-17T18:05:16.325438Z`
 - Accepted baseline: `20260530153903` — `f5a6fd3600165ec6791b0c47d8eb8cbb657bb2de6d891a0e57490a4cf5794844`
 - Capability changes: none observed in the comparison model.
 
@@ -433,6 +434,16 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 - Comparison: `compared`; reviewer-attention changes: 0
 - First seen: `2026-10-23T16:11:53.947925Z`
 - Accepted baseline: `v0.1.16` — `a8924e945dcfd57372c11a8ac8d5fa3681c3beb0171cd3991d90fccc53e161b6`
+- Capability changes: none observed in the comparison model.
+
+## CheatDeck
+
+- Repository: `https://github.com/SheffeyG/CheatDeck`
+- Candidate: `v2.1.0` — `7100e9cf75b056b3a489d67ab6e1b21d3d7f94c33f16d8f4677e47657c839923`
+- Classification: **PASS\_WITH\_WARNINGS** (risk 2)
+- Comparison: `compared`; reviewer-attention changes: 0
+- First seen: `2026-12-17T18:05:16.325438Z`
+- Accepted baseline: `v2.0.0` — `32e2931f9ca8083c1605f04b4ed089b0bf210f79db236a7fd34f02c519e902d9`
 - Capability changes: none observed in the comparison model.
 
 ## Launch Options

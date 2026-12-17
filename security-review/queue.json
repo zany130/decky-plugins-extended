@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:05:00.635501Z",
-  "item_count": 32,
+  "generated_at": "2026-12-17T18:05:16.325438Z",
+  "item_count": 33,
   "items": [
     {
       "artifact_sha256": "",
@@ -716,7 +716,7 @@
       "source_commit": "9cb344555b7e5cdbeeeeb7e2d8784b89321f7f04"
     },
     {
-      "artifact_sha256": "39d95e94ed13d0f0c09d4193b0385321fc8f799da1c45c57f0baf44fefd750b9",
+      "artifact_sha256": "56d5f60ba0a5eb33ca82c50ae5fe10b55fb1dedd1012761326879350ff09e89f",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -738,7 +738,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +44/-0",
+          "summary": "network destinations +45/-0",
           "title": "Network communication"
         },
         {
@@ -759,27 +759,27 @@
           "id": "source_release_integrity",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "source/release difference profile changed (1 count change(s))",
+          "summary": "source/release difference profile changed (1 count change(s)); rule profile +1/-0",
           "title": "Published release versus source"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-17T00:06:47.971349Z",
+      "first_seen_at": "2026-12-17T18:05:16.325438Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.111.0",
+      "release": "panel-de-control-v0.113.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
-      "risk_score": 1087,
+      "risk_score": 1117,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "7100d5eddd445032bc3130c665db197da19e87df"
+      "source_commit": "289dce66c51b56937aa326da1beadb771e666d77"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1244,26 +1244,26 @@
       "source_commit": "2a6184cde761971b190511f86b2f9f14fa43ee81"
     },
     {
-      "artifact_sha256": "ea0668db836be91bd51ca64393f92e8146711dd0b9be7e3cac395581d8a46302",
+      "artifact_sha256": "37c4b16ac4ebde37c0ac0a474295eb974bc993e12632baac26ffacfc667bdd38",
       "baseline_artifact_sha256": "f5a6fd3600165ec6791b0c47d8eb8cbb657bb2de6d891a0e57490a4cf5794844",
       "baseline_release": "20260530153903",
       "changed_capabilities": [],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "PASS_WITH_WARNINGS",
-      "first_seen_at": "2026-11-17T15:06:41.268346Z",
+      "first_seen_at": "2026-12-17T18:05:16.325438Z",
       "plugin_name": "Game Sync",
       "priority": "normal",
       "reasons": [
         "new_artifact"
       ],
-      "release": "20261117135440",
+      "release": "20261217151931",
       "repository": "https://github.com/AkazaRenn/SDH-GameSync",
       "reviewer_attention_count": 0,
       "risk_score": 12,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "891f5b17bbd187c28bbd676864c74a152b94e15e"
+      "source_commit": "cf091aaef9448b758b148a0b4cca48db3b1f1af0"
     },
     {
       "artifact_sha256": "622d71d30075ffc46efed4cca096b5e3e8d7e38bcc721240de447499d5f34be4",
@@ -1354,6 +1354,28 @@
       "source_commit": "14af88d2830c3c8efbeec7f61fc1669b50694176"
     },
     {
+      "artifact_sha256": "7100e9cf75b056b3a489d67ab6e1b21d3d7f94c33f16d8f4677e47657c839923",
+      "baseline_artifact_sha256": "32e2931f9ca8083c1605f04b4ed089b0bf210f79db236a7fd34f02c519e902d9",
+      "baseline_release": "v2.0.0",
+      "changed_capabilities": [],
+      "comparison_status": "compared",
+      "error_count": 0,
+      "final_classification": "PASS_WITH_WARNINGS",
+      "first_seen_at": "2026-12-17T18:05:16.325438Z",
+      "plugin_name": "CheatDeck",
+      "priority": "normal",
+      "reasons": [
+        "new_artifact"
+      ],
+      "release": "v2.1.0",
+      "repository": "https://github.com/SheffeyG/CheatDeck",
+      "reviewer_attention_count": 0,
+      "risk_score": 2,
+      "same_artifact": false,
+      "scanner_failures": [],
+      "source_commit": "d795b2d44248150aa35a5b993e66f78acf6185a1"
+    },
+    {
       "artifact_sha256": "685a6cd500e7ff297e03684fd6776db9546ef3c2658e5cd686596d7f2e5edc9b",
       "baseline_artifact_sha256": "377c1625de950b071e275e65c48e8c7869c7717de4a4878970fb74414e95a668",
       "baseline_release": "v1.14.0",
@@ -1399,5 +1421,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50048009319"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50120788234"
 }
