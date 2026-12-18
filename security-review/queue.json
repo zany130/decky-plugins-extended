@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:05:28.851970Z",
+  "generated_at": "2026-12-18T12:05:09.963469Z",
   "item_count": 34,
   "items": [
     {
@@ -716,7 +716,7 @@
       "source_commit": "9cb344555b7e5cdbeeeeb7e2d8784b89321f7f04"
     },
     {
-      "artifact_sha256": "56d5f60ba0a5eb33ca82c50ae5fe10b55fb1dedd1012761326879350ff09e89f",
+      "artifact_sha256": "6e386eb1d298399366b24666b75fe1cf66b6c44dcaeec40f4be1ef484e13cb18",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -766,20 +766,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-17T18:05:16.325438Z",
+      "first_seen_at": "2026-12-18T12:05:09.963469Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.113.0",
+      "release": "panel-de-control-v0.114.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
       "risk_score": 1117,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "289dce66c51b56937aa326da1beadb771e666d77"
+      "source_commit": "0cd5368c8992d79580eb411281912b6d157382b5"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1101,10 +1101,17 @@
       "source_commit": "4787eec786d172b8aa44cbefd51e63410a96e7c8"
     },
     {
-      "artifact_sha256": "474b261586ac6396bf17ddc530f7e8b59e732cb55362def30e45cfef37fb5bdf",
+      "artifact_sha256": "410411a41fd8449cabc65ce97c0501a72ec5e9e3ede4eb3d31e3d57d5853348a",
       "baseline_artifact_sha256": "bbd64bc92b1409d2bfd1535634c6d3b35ca75eeba8daef1d3dfcac7a9f33389e",
       "baseline_release": "2.0.15",
       "changed_capabilities": [
+        {
+          "id": "known_vulnerabilities",
+          "reviewer_attention": true,
+          "status_change": "newly_observed",
+          "summary": "not_observed -> observed; rule profile +1/-0",
+          "title": "Known vulnerabilities"
+        },
         {
           "id": "native_code",
           "reviewer_attention": true,
@@ -1130,20 +1137,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-11-06T13:32:26.419217Z",
+      "first_seen_at": "2026-12-18T12:05:09.963469Z",
       "plugin_name": "MagicPods",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "2.0.24",
+      "release": "2.0.25",
       "repository": "https://github.com/steam3d/MagicPodsDecky",
-      "reviewer_attention_count": 3,
-      "risk_score": 232,
+      "reviewer_attention_count": 4,
+      "risk_score": 237,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "f8312451874cc2b33f74210aea51a72278f1867d"
+      "source_commit": "02db4b20f6e55ad97d9bc1f379c6e185b21fa51c"
     },
     {
       "artifact_sha256": "070d8850fcacd98db20cf45c09810f9d43898b00fa464673db5664530877daed",
@@ -1443,5 +1450,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50236779936"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50291019162"
 }

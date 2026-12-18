@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **34** — critical 5, high 20, normal 9.
-Generated: `2026-12-18T06:05:28.851970Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50236779936
+Generated: `2026-12-18T12:05:09.963469Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50291019162
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,14 +20,14 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.113.0 / `56d5f60ba0a5` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.114.0 / `6e386eb1d298` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.52.1 / `4c6b4d358850` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | MagicPods | 2.0.24 / `474b261586ac` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | MagicPods | 2.0.25 / `410411a41fd8` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky LSFG-VK | v0.15.0 / `bced86f286f6` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | Decky Notifications | 1.0 / `c48de9ce7a8b` | unavailable | PASS\_WITH\_WARNINGS | baseline unavailable |
@@ -242,10 +242,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.113.0` — `56d5f60ba0a5eb33ca82c50ae5fe10b55fb1dedd1012761326879350ff09e89f`
+- Candidate: `panel-de-control-v0.114.0` — `6e386eb1d298399366b24666b75fe1cf66b6c44dcaeec40f4be1ef484e13cb18`
 - Classification: **MANUAL\_REVIEW** (risk 1117)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-17T18:05:16.325438Z`
+- First seen: `2026-12-18T12:05:09.963469Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
@@ -343,12 +343,13 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## MagicPods
 
 - Repository: `https://github.com/steam3d/MagicPodsDecky`
-- Candidate: `2.0.24` — `474b261586ac6396bf17ddc530f7e8b59e732cb55362def30e45cfef37fb5bdf`
-- Classification: **MANUAL\_REVIEW** (risk 232)
-- Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-11-06T13:32:26.419217Z`
+- Candidate: `2.0.25` — `410411a41fd8449cabc65ce97c0501a72ec5e9e3ede4eb3d31e3d57d5853348a`
+- Classification: **MANUAL\_REVIEW** (risk 237)
+- Comparison: `compared`; reviewer-attention changes: 4
+- First seen: `2026-12-18T12:05:09.963469Z`
 - Accepted baseline: `2.0.15` — `bbd64bc92b1409d2bfd1535634c6d3b35ca75eeba8daef1d3dfcac7a9f33389e`
 - Capability changes:
+  - **Known vulnerabilities:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Native executable code:** native binaries +3/-1 — **review**
   - **Network communication:** network destinations +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
