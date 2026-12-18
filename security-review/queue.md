@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **34** — critical 5, high 20, normal 9.
-Generated: `2026-12-18T00:06:49.584505Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50188760776
+Generated: `2026-12-18T06:05:28.851970Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50236779936
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **HIGH** | PlayTime | v3.3.4 / `0709f3c7e5a4` | v3.3.0 / `1d8a520b499b` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Metadata | v0.8.0 / `28f66134d156` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Metadata | v0.8.1 / `70538c404380` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | SDH-Ludusavi | v0.5.4 / `b1c9fd32ec4a` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
@@ -23,7 +23,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.113.0 / `56d5f60ba0a5` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.52.0 / `84badeb72525` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.52.1 / `4c6b4d358850` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -158,15 +158,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Metadata
 
 - Repository: `https://github.com/beallio/Decky-Metadata`
-- Candidate: `v0.8.0` — `28f66134d15643adb0c94f38bfdae5d9b725b471ca9356e242804026c6101114`
-- Classification: **MANUAL\_REVIEW** (risk 167)
+- Candidate: `v0.8.1` — `70538c404380a9b05ba060830d5173b0985eb2e07589ba14e22c840c3a17e068`
+- Classification: **MANUAL\_REVIEW** (risk 237)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-12T00:06:57.836470Z`
+- First seen: `2026-12-18T06:05:28.851970Z`
 - Accepted baseline: `v0.3.6` — `0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5`
 - Capability changes:
-  - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
+  - **Command and process execution:** not\_observed -\> observed; rule profile +3/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +2/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +15/-5 — **review**
+  - **Network communication:** network destinations +19/-5 — **review**
   - **Published release versus source:** not\_observed -\> observed; source/release difference profile changed; rule profile +2/-0 — **review**
 
 ## Decky UI Restored
@@ -286,10 +286,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.52.0` — `84badeb72525e1825ef6aece8f32d8880ab7fa6cd9ef6bb4e05166cad37603ae`
+- Candidate: `v1.52.1` — `4c6b4d358850e4833ac2dd8830bfe3ec80fdb971da285c1e9ec8c7f17138267e`
 - Classification: **MANUAL\_REVIEW** (risk 922)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-18T00:06:49.584505Z`
+- First seen: `2026-12-18T06:05:28.851970Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +9/-2 — **review**
