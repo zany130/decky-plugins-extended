@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:05:09.963469Z",
+  "generated_at": "2026-12-18T18:04:56.702334Z",
   "item_count": 34,
   "items": [
     {
@@ -716,7 +716,7 @@
       "source_commit": "9cb344555b7e5cdbeeeeb7e2d8784b89321f7f04"
     },
     {
-      "artifact_sha256": "6e386eb1d298399366b24666b75fe1cf66b6c44dcaeec40f4be1ef484e13cb18",
+      "artifact_sha256": "92247c52f25bca10c7c8808953f7e85da4a98b731beccf027980d05bef7845c5",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -766,20 +766,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-18T12:05:09.963469Z",
+      "first_seen_at": "2026-12-18T18:04:56.702334Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.114.0",
+      "release": "panel-de-control-v0.114.1",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
       "risk_score": 1117,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "0cd5368c8992d79580eb411281912b6d157382b5"
+      "source_commit": "863ba5963c8438929d8c095cf3a6f107dc95d5e0"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -886,7 +886,7 @@
       "source_commit": "8c05481efcb47fbefdabd1ffc7aa58c2466f64f5"
     },
     {
-      "artifact_sha256": "4c6b4d358850e4833ac2dd8830bfe3ec80fdb971da285c1e9ec8c7f17138267e",
+      "artifact_sha256": "955422595059d29b10cc1f0c4f77cfe4f66ff00d6272119116c9c4d968937fa6",
       "baseline_artifact_sha256": "4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38",
       "baseline_release": "v1.21.1",
       "changed_capabilities": [
@@ -922,20 +922,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-18T06:05:28.851970Z",
+      "first_seen_at": "2026-12-18T18:04:56.702334Z",
       "plugin_name": "Steamcord",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v1.52.1",
+      "release": "v1.53.0",
       "repository": "https://github.com/Necrosiak/Steamcord",
       "reviewer_attention_count": 4,
       "risk_score": 922,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "5e1cabfe144cab8f6507076ce4b2847784523f22"
+      "source_commit": "fae54f4811b16dc8e439d97ed2143d593a38c7ef"
     },
     {
       "artifact_sha256": "02e8ca930c86f71eca88107524d5d314b21219d91cbf8294ffb456a5850613eb",
@@ -1450,5 +1450,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50291019162"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50355770375"
 }
