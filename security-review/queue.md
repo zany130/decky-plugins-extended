@@ -1,8 +1,8 @@
 # Security Review Queue
 
-Pending artifacts: **33** — critical 5, high 20, normal 8.
-Generated: `2026-12-17T18:05:16.325438Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50120788234
+Pending artifacts: **34** — critical 5, high 20, normal 9.
+Generated: `2026-12-18T00:06:49.584505Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50188760776
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.113.0 / `56d5f60ba0a5` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.51.1 / `7477aee8ced5` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.52.0 / `84badeb72525` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -39,6 +39,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **NORMAL** | CheatDeck | v2.1.0 / `7100e9cf75b0` | v2.0.0 / `32e2931f9ca8` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
+| **NORMAL** | RSM-Decky | v1.0.2 / `477ce6aff665` | v1.0.1 / `039a603b75ef` | MANUAL\_REVIEW | new artifact |
 
 ## https://github.com/Rayekkk/LeGo-Vibe-Control
 
@@ -285,10 +286,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.51.1` — `7477aee8ced5efb65e6a4777c4a47d173c4be90c159f1a4ce3302c054d2eba5f`
+- Candidate: `v1.52.0` — `84badeb72525e1825ef6aece8f32d8880ab7fa6cd9ef6bb4e05166cad37603ae`
 - Classification: **MANUAL\_REVIEW** (risk 922)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-17T12:05:00.635501Z`
+- First seen: `2026-12-18T00:06:49.584505Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +9/-2 — **review**
@@ -464,4 +465,14 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 - Comparison: `compared`; reviewer-attention changes: 0
 - First seen: `2026-10-22T21:04:31.357640Z`
 - Accepted baseline: `20260723060434` — `18b90ac0125350715170dae88e8235c6a70d63833a8d4015410f8c8ea82b996b`
+- Capability changes: none observed in the comparison model.
+
+## RSM-Decky
+
+- Repository: `https://github.com/zany130/RSM-Decky`
+- Candidate: `v1.0.2` — `477ce6aff6651b71a30282015ab780d2547f9d4c553b4c7ae32ce8df382dafb6`
+- Classification: **MANUAL\_REVIEW** (risk 157)
+- Comparison: `compared`; reviewer-attention changes: 0
+- First seen: `2026-12-18T00:06:49.584505Z`
+- Accepted baseline: `v1.0.1` — `039a603b75ef5d7d5b8aac0b8172069e15e607e563256932ac36f8ed5c368a61`
 - Capability changes: none observed in the comparison model.

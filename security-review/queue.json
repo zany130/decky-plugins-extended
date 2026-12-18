@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T18:05:16.325438Z",
-  "item_count": 33,
+  "generated_at": "2026-12-18T00:06:49.584505Z",
+  "item_count": 34,
   "items": [
     {
       "artifact_sha256": "",
@@ -886,7 +886,7 @@
       "source_commit": "8c05481efcb47fbefdabd1ffc7aa58c2466f64f5"
     },
     {
-      "artifact_sha256": "7477aee8ced5efb65e6a4777c4a47d173c4be90c159f1a4ce3302c054d2eba5f",
+      "artifact_sha256": "84badeb72525e1825ef6aece8f32d8880ab7fa6cd9ef6bb4e05166cad37603ae",
       "baseline_artifact_sha256": "4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38",
       "baseline_release": "v1.21.1",
       "changed_capabilities": [
@@ -922,20 +922,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-17T12:05:00.635501Z",
+      "first_seen_at": "2026-12-18T00:06:49.584505Z",
       "plugin_name": "Steamcord",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v1.51.1",
+      "release": "v1.52.0",
       "repository": "https://github.com/Necrosiak/Steamcord",
       "reviewer_attention_count": 4,
       "risk_score": 922,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "ac15238388e64054f63f6aa30b25a3b1ef1f9193"
+      "source_commit": "059d2e7b849bf9103f24537db2a9140ae601e59c"
     },
     {
       "artifact_sha256": "02e8ca930c86f71eca88107524d5d314b21219d91cbf8294ffb456a5850613eb",
@@ -1418,8 +1418,30 @@
       "same_artifact": false,
       "scanner_failures": [],
       "source_commit": "c2204dfc2a1234ea12fa3e24cb18fe5eec883221"
+    },
+    {
+      "artifact_sha256": "477ce6aff6651b71a30282015ab780d2547f9d4c553b4c7ae32ce8df382dafb6",
+      "baseline_artifact_sha256": "039a603b75ef5d7d5b8aac0b8172069e15e607e563256932ac36f8ed5c368a61",
+      "baseline_release": "v1.0.1",
+      "changed_capabilities": [],
+      "comparison_status": "compared",
+      "error_count": 0,
+      "final_classification": "MANUAL_REVIEW",
+      "first_seen_at": "2026-12-18T00:06:49.584505Z",
+      "plugin_name": "RSM-Decky",
+      "priority": "normal",
+      "reasons": [
+        "new_artifact"
+      ],
+      "release": "v1.0.2",
+      "repository": "https://github.com/zany130/RSM-Decky",
+      "reviewer_attention_count": 0,
+      "risk_score": 157,
+      "same_artifact": false,
+      "scanner_failures": [],
+      "source_commit": "a3a1e3dae1def4c4256135dc77fb04e65e516c65"
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50120788234"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50188760776"
 }
