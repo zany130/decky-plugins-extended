@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **34** — critical 5, high 21, normal 8.
-Generated: `2026-12-19T06:04:44.534185Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50452048823
+Generated: `2026-12-19T18:04:15.563005Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50520780888
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -23,8 +23,8 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.114.1 / `92247c52f25b` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.54.0 / `d4c35467f625` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | 16:10 Fixes | v0.1.20 / `733a867c91fd` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.55.0 / `b333f68726f4` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -32,7 +32,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky LSFG-VK | v0.15.0 / `bced86f286f6` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | Decky Notifications | 1.0 / `c48de9ce7a8b` | unavailable | PASS\_WITH\_WARNINGS | baseline unavailable |
-| **NORMAL** | Game Sync | 20261217151931 / `37c4b16ac4eb` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
+| **NORMAL** | Game Sync | 20261219153451 / `d0163cf89dcb` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | ProtonDB Badges | v1.4.1 / `622d71d30075` | v1.3.3 / `0cbf5948ca5a` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Docky | v1.4.15 / `605a4b85b574` | v1.4.8 / `6fa09e2dbfa7` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | vpn-deck | v3.0.0 / `58614ab76694` | v2.3.0 / `27936a0a8228` | MANUAL\_REVIEW | new artifact |
@@ -286,10 +286,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.54.0` — `d4c35467f6259a5c25a9241a3b66093f4909b2615bea79b05886f021a12e89ff`
+- Candidate: `v1.55.0` — `b333f68726f4f0f15e148b61aca95a7a6968cc40910990e5b2b580a815a8b4fc`
 - Classification: **MANUAL\_REVIEW** (risk 922)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-19T00:06:04.114241Z`
+- First seen: `2026-12-19T18:04:15.563005Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +8/-3 — **review**
@@ -300,10 +300,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## 16:10 Fixes
 
 - Repository: `https://github.com/nucat176/decky-16x10-fixes`
-- Candidate: `v0.1.20` — `733a867c91fdd4cad8288368a5e606cb8266c3777b369550ad186e393a960180`
+- Candidate: `v0.1.21` — `bcf97ba1f39a8efc1e63f2008cd3c6f42a2654ec99dff7538ddf0ff217996154`
 - Classification: **MANUAL\_REVIEW** (risk 47)
 - Comparison: `compared`; reviewer-attention changes: 1
-- First seen: `2026-12-19T06:04:44.534185Z`
+- First seen: `2026-12-19T18:04:15.563005Z`
 - Accepted baseline: `v0.1.16` — `a8924e945dcfd57372c11a8ac8d5fa3681c3beb0171cd3991d90fccc53e161b6`
 - Capability changes:
   - **Network communication:** network destinations +1/-0 — **review**
@@ -402,10 +402,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Game Sync
 
 - Repository: `https://github.com/AkazaRenn/SDH-GameSync`
-- Candidate: `20261217151931` — `37c4b16ac4ebde37c0ac0a474295eb974bc993e12632baac26ffacfc667bdd38`
+- Candidate: `20261219153451` — `d0163cf89dcb27570a6ed6517c7faf96afa00a65b99e33a669e9fdcefc1518f8`
 - Classification: **PASS\_WITH\_WARNINGS** (risk 12)
 - Comparison: `compared`; reviewer-attention changes: 0
-- First seen: `2026-12-17T18:05:16.325438Z`
+- First seen: `2026-12-19T18:04:15.563005Z`
 - Accepted baseline: `20260530153903` — `f5a6fd3600165ec6791b0c47d8eb8cbb657bb2de6d891a0e57490a4cf5794844`
 - Capability changes: none observed in the comparison model.
 
