@@ -1,8 +1,8 @@
 # Security Review Queue
 
-Pending artifacts: **34** — critical 5, high 20, normal 9.
-Generated: `2026-12-19T00:06:04.114241Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50415017533
+Pending artifacts: **34** — critical 5, high 21, normal 8.
+Generated: `2026-12-19T06:04:44.534185Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50452048823
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -24,6 +24,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.54.0 / `d4c35467f625` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | 16:10 Fixes | v0.1.20 / `733a867c91fd` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
@@ -35,7 +36,6 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **NORMAL** | ProtonDB Badges | v1.4.1 / `622d71d30075` | v1.3.3 / `0cbf5948ca5a` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Docky | v1.4.15 / `605a4b85b574` | v1.4.8 / `6fa09e2dbfa7` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | vpn-deck | v3.0.0 / `58614ab76694` | v2.3.0 / `27936a0a8228` | MANUAL\_REVIEW | new artifact |
-| **NORMAL** | 16:10 Fixes | v0.1.18 / `165fe644b442` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | CheatDeck | v2.1.0 / `7100e9cf75b0` | v2.0.0 / `32e2931f9ca8` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
@@ -297,6 +297,17 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
   - **Credentials and sensitive data:** rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
 
+## 16:10 Fixes
+
+- Repository: `https://github.com/nucat176/decky-16x10-fixes`
+- Candidate: `v0.1.20` — `733a867c91fdd4cad8288368a5e606cb8266c3777b369550ad186e393a960180`
+- Classification: **MANUAL\_REVIEW** (risk 47)
+- Comparison: `compared`; reviewer-attention changes: 1
+- First seen: `2026-12-19T06:04:44.534185Z`
+- Accepted baseline: `v0.1.16` — `a8924e945dcfd57372c11a8ac8d5fa3681c3beb0171cd3991d90fccc53e161b6`
+- Capability changes:
+  - **Network communication:** network destinations +1/-0 — **review**
+
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
@@ -426,16 +437,6 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 - Comparison: `compared`; reviewer-attention changes: 0
 - First seen: `2026-10-22T21:04:31.357640Z`
 - Accepted baseline: `v2.3.0` — `27936a0a822873f8653607fb90ec4b2d14d418343b22dc17acb92568eb6cb604`
-- Capability changes: none observed in the comparison model.
-
-## 16:10 Fixes
-
-- Repository: `https://github.com/nucat176/decky-16x10-fixes`
-- Candidate: `v0.1.18` — `165fe644b44200cb8953f18dc4170520e8b783df000c512bf669402fcf284f77`
-- Classification: **MANUAL\_REVIEW** (risk 47)
-- Comparison: `compared`; reviewer-attention changes: 0
-- First seen: `2026-10-23T16:11:53.947925Z`
-- Accepted baseline: `v0.1.16` — `a8924e945dcfd57372c11a8ac8d5fa3681c3beb0171cd3991d90fccc53e161b6`
 - Capability changes: none observed in the comparison model.
 
 ## CheatDeck

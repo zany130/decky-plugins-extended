@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T00:06:04.114241Z",
+  "generated_at": "2026-12-19T06:04:44.534185Z",
   "item_count": 34,
   "items": [
     {
@@ -938,6 +938,37 @@
       "source_commit": "ac4d32aba0b6885d367694db1de7d374b568e6b6"
     },
     {
+      "artifact_sha256": "733a867c91fdd4cad8288368a5e606cb8266c3777b369550ad186e393a960180",
+      "baseline_artifact_sha256": "a8924e945dcfd57372c11a8ac8d5fa3681c3beb0171cd3991d90fccc53e161b6",
+      "baseline_release": "v0.1.16",
+      "changed_capabilities": [
+        {
+          "id": "network_communication",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "network destinations +1/-0",
+          "title": "Network communication"
+        }
+      ],
+      "comparison_status": "compared",
+      "error_count": 0,
+      "final_classification": "MANUAL_REVIEW",
+      "first_seen_at": "2026-12-19T06:04:44.534185Z",
+      "plugin_name": "16:10 Fixes",
+      "priority": "high",
+      "reasons": [
+        "new_artifact",
+        "security_delta"
+      ],
+      "release": "v0.1.20",
+      "repository": "https://github.com/nucat176/decky-16x10-fixes",
+      "reviewer_attention_count": 1,
+      "risk_score": 47,
+      "same_artifact": false,
+      "scanner_failures": [],
+      "source_commit": "0265c65ea31f5e30fec3efa8132cc6d17400b19d"
+    },
+    {
       "artifact_sha256": "02e8ca930c86f71eca88107524d5d314b21219d91cbf8294ffb456a5850613eb",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
@@ -1339,28 +1370,6 @@
       "source_commit": "0d3df1f70c5f937256138b103a25206df5989b02"
     },
     {
-      "artifact_sha256": "165fe644b44200cb8953f18dc4170520e8b783df000c512bf669402fcf284f77",
-      "baseline_artifact_sha256": "a8924e945dcfd57372c11a8ac8d5fa3681c3beb0171cd3991d90fccc53e161b6",
-      "baseline_release": "v0.1.16",
-      "changed_capabilities": [],
-      "comparison_status": "compared",
-      "error_count": 0,
-      "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-10-23T16:11:53.947925Z",
-      "plugin_name": "16:10 Fixes",
-      "priority": "normal",
-      "reasons": [
-        "new_artifact"
-      ],
-      "release": "v0.1.18",
-      "repository": "https://github.com/nucat176/decky-16x10-fixes",
-      "reviewer_attention_count": 0,
-      "risk_score": 47,
-      "same_artifact": false,
-      "scanner_failures": [],
-      "source_commit": "14af88d2830c3c8efbeec7f61fc1669b50694176"
-    },
-    {
       "artifact_sha256": "7100e9cf75b056b3a489d67ab6e1b21d3d7f94c33f16d8f4677e47657c839923",
       "baseline_artifact_sha256": "32e2931f9ca8083c1605f04b4ed089b0bf210f79db236a7fd34f02c519e902d9",
       "baseline_release": "v2.0.0",
@@ -1450,5 +1459,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50415017533"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50452048823"
 }
