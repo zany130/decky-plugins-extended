@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **34** — critical 5, high 21, normal 8.
-Generated: `2026-12-19T18:04:15.563005Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50520780888
+Generated: `2026-12-20T00:06:06.258437Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50557072321
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,10 +20,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.114.1 / `92247c52f25b` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.115.0 / `81638e23c5ee` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.55.0 / `b333f68726f4` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.56.0 / `0377c9fd4b14` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.47.0 / `02e8ca930c86` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
@@ -242,10 +242,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.114.1` — `92247c52f25bca10c7c8808953f7e85da4a98b731beccf027980d05bef7845c5`
+- Candidate: `panel-de-control-v0.115.0` — `81638e23c5ee917ef70223c6014f992de830f01748651ceb4c06cc5b544bb131`
 - Classification: **MANUAL\_REVIEW** (risk 1117)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-18T18:04:56.702334Z`
+- First seen: `2026-12-20T00:06:06.258437Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
@@ -286,10 +286,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.55.0` — `b333f68726f4f0f15e148b61aca95a7a6968cc40910990e5b2b580a815a8b4fc`
+- Candidate: `v1.56.0` — `0377c9fd4b146fb96b38b2fd54fed807001ecce0b6adeaf248833304efb31d46`
 - Classification: **MANUAL\_REVIEW** (risk 922)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-19T18:04:15.563005Z`
+- First seen: `2026-12-20T00:06:06.258437Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +8/-3 — **review**
