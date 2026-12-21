@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:03:52.002453Z",
+  "generated_at": "2026-12-21T12:05:28.326064Z",
   "item_count": 34,
   "items": [
     {
@@ -694,14 +694,14 @@
       "source_commit": "9e4fb0211c89accebb3c24cec1a823b279d48abc"
     },
     {
-      "artifact_sha256": "214f865c510a32f6981da97b903710d2fcd00efdf8d9f53d347fdb02b813d6da",
+      "artifact_sha256": "9e53b56222cde9e3f559d6bc01e6f7105489667573d0432ae011c98c195dfb91",
       "baseline_artifact_sha256": "",
       "baseline_release": "",
       "changed_capabilities": [],
       "comparison_status": "baseline_not_found",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-11T18:06:25.047391Z",
+      "first_seen_at": "2026-12-21T12:05:28.326064Z",
       "plugin_name": "MoonDeck",
       "priority": "high",
       "reasons": [
@@ -713,7 +713,7 @@
       "risk_score": 7396,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "9cb344555b7e5cdbeeeeb7e2d8784b89321f7f04"
+      "source_commit": "d8b641c4595c1ac36668359334d230027aea9c45"
     },
     {
       "artifact_sha256": "81638e23c5ee917ef70223c6014f992de830f01748651ceb4c06cc5b544bb131",
@@ -1459,5 +1459,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50622373932"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50796039149"
 }

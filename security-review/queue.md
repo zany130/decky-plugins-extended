@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **34** — critical 5, high 21, normal 8.
-Generated: `2026-12-20T12:03:52.002453Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50622373932
+Generated: `2026-12-21T12:05:28.326064Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50796039149
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | MoonDeck | nightly / `214f865c510a` | unavailable | MANUAL\_REVIEW | baseline unavailable |
+| **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Panel de Control | panel-de-control-v0.115.0 / `81638e23c5ee` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
@@ -232,10 +232,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## MoonDeck
 
 - Repository: `https://github.com/FrogTheFrog/moondeck`
-- Candidate: `nightly` — `214f865c510a32f6981da97b903710d2fcd00efdf8d9f53d347fdb02b813d6da`
+- Candidate: `nightly` — `9e53b56222cde9e3f559d6bc01e6f7105489667573d0432ae011c98c195dfb91`
 - Classification: **MANUAL\_REVIEW** (risk 7396)
 - Comparison: `baseline_not_found`; reviewer-attention changes: 0
-- First seen: `2026-12-11T18:06:25.047391Z`
+- First seen: `2026-12-21T12:05:28.326064Z`
 - Accepted baseline: unavailable
 - Capability changes: none observed in the comparison model.
 
