@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-22T12:04:53.212086Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51052180659
+Generated: `2026-12-22T18:04:36.663427Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51130354658
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Decky Metadata | v0.9.0 / `a5a4f8ede8a1` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | SDH-Ludusavi | v0.5.4 / `b1c9fd32ec4a` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | ThemeDeck | v4.1.0 / `ab0c936a76d5` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
@@ -27,7 +27,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.51.0 / `4da92e7e380a` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Deck Shelves | v3.5.0 / `34ebe9b07562` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.25 / `410411a41fd8` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
@@ -199,10 +199,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## ThemeDeck
 
 - Repository: `https://github.com/BrenticusMaximus/ThemeDeck`
-- Candidate: `v4.0.0` — `9a2bd31bf4a9daeb2a2c3ba1e3b94fab4259dac27166a2098405580e3063b9c0`
+- Candidate: `v4.1.0` — `ab0c936a76d57bffa2dafab13e89a0a197d5e695187b3e1ffee7a3e701363215`
 - Classification: **MANUAL\_REVIEW** (risk 87)
 - Comparison: `compared`; reviewer-attention changes: 1
-- First seen: `2026-11-03T22:42:30.414031Z`
+- First seen: `2026-12-22T18:04:36.663427Z`
 - Accepted baseline: `v3.0.1` — `92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585`
 - Capability changes:
   - **Command and process execution:** rule profile +1/-0 — **review**
@@ -342,15 +342,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Deck Shelves
 
 - Repository: `https://github.com/santojon/Deck-Shelves`
-- Candidate: `v3.4.2` — `dc02807bfc33a35696736ab3d31126e322b98fd57b30f61dd79317b9b904b7cd`
-- Classification: **MANUAL\_REVIEW** (risk 44)
+- Candidate: `v3.5.0` — `34ebe9b075624b32e93380786939e6c48ee4767161dd5b8ebc77c361e5770b9d`
+- Classification: **MANUAL\_REVIEW** (risk 67)
 - Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-12-01T18:05:37.644081Z`
+- First seen: `2026-12-22T18:04:36.663427Z`
 - Accepted baseline: `v3.1.0` — `71a7c6d4f53eebbcd86d2d0e7563945bb4154b92edcc68e33af8caa7fde2e8d9`
 - Capability changes:
   - **Command and process execution:** rule profile +0/-1 — **review**
-  - **Network communication:** network destinations +2/-0 — **review**
-  - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
+  - **Network communication:** network destinations +7/-3 — **review**
+  - **Privileged and system-level access:** not\_observed -\> observed; rule profile +1/-0 — **review**
 
 ## MagicBlack
 
