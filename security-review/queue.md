@@ -1,8 +1,8 @@
 # Security Review Queue
 
-Pending artifacts: **34** — critical 5, high 21, normal 8.
-Generated: `2026-12-22T00:06:55.508173Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50931181423
+Pending artifacts: **35** — critical 5, high 22, normal 8.
+Generated: `2026-12-22T12:04:53.212086Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51052180659
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **CRITICAL** | https://github.com/Rayekkk/LeGoTDP |  / `unavailable` | 1.6.1 / `2bccb912292b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | Muon | 0.5.0.4 / `bcf1c7a02c7d` | unavailable | BLOCK | blocked by policy, baseline unavailable |
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
-| **HIGH** | PlayTime | v3.3.4 / `0709f3c7e5a4` | v3.3.0 / `1d8a520b499b` | PASS\_WITH\_WARNINGS | new artifact, security delta |
+| **HIGH** | PlayTime | v3.3.5 / `c7a0e8cf6c06` | v3.3.0 / `1d8a520b499b` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Metadata | v0.9.0 / `a5a4f8ede8a1` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
@@ -20,7 +20,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.116.0 / `c18b1929921e` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.116.1 / `26cab1906228` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.56.0 / `0377c9fd4b14` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
@@ -28,6 +28,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Achievement Companion | v0.51.0 / `4da92e7e380a` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.4.2 / `dc02807bfc33` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.25 / `410411a41fd8` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky LSFG-VK | v0.15.0 / `bced86f286f6` | v0.12.8 / `322f6eec21a4` | PASS\_WITH\_WARNINGS | new artifact, security delta |
@@ -134,10 +135,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## PlayTime
 
 - Repository: `https://github.com/0u73r-h34v3n/SDH-PlayTime`
-- Candidate: `v3.3.4` — `0709f3c7e5a4c5f2cf0ff94bd5ba480388ecb867715d902f64870f26f146f8d3`
+- Candidate: `v3.3.5` — `c7a0e8cf6c06eec46d025ab669afd899168e8df0a8c682eb32dad5e048f492ec`
 - Classification: **PASS\_WITH\_WARNINGS** (risk 7)
 - Comparison: `compared`; reviewer-attention changes: 2
-- First seen: `2026-12-13T18:04:35.363979Z`
+- First seen: `2026-12-22T12:04:53.212086Z`
 - Accepted baseline: `v3.3.0` — `1d8a520b499bb365dfb9ca87b03aaa0ba1afb4f57a6b1fc3b7b6183b5b53399e`
 - Capability changes:
   - **Command and process execution:** observed -\> not\_observed; rule profile +0/-1 — **review**
@@ -242,10 +243,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.116.0` — `c18b1929921e64cecab26002d78097b3121b3c6a1f7578fb5252aeeda4c6864d`
+- Candidate: `panel-de-control-v0.116.1` — `26cab190622852743dd784f0b993adaab6e5bf2d4ccc60cfb2ee54183210123b`
 - Classification: **MANUAL\_REVIEW** (risk 1142)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-22T00:06:55.508173Z`
+- First seen: `2026-12-22T12:04:53.212086Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
@@ -350,6 +351,18 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
   - **Command and process execution:** rule profile +0/-1 — **review**
   - **Network communication:** network destinations +2/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)) — **review**
+
+## MagicBlack
+
+- Repository: `https://github.com/steam3d/MagicBlackDecky`
+- Candidate: `2.0.3` — `c70bfa31fd5c0a10896f8fa306dd0ff05494292b9e60ea143d62afb11b74c97d`
+- Classification: **MANUAL\_REVIEW** (risk 52)
+- Comparison: `compared`; reviewer-attention changes: 2
+- First seen: `2026-12-22T12:04:53.212086Z`
+- Accepted baseline: `2.0.0` — `7d8257c26a06da2aa4b44a154fc2ea505cf69b09478044a7dd6f8ac3f642274e`
+- Capability changes:
+  - **Known vulnerabilities:** not\_observed -\> observed; rule profile +1/-0 — **review**
+  - **Published release versus source:** source/release difference profile changed — **review**
 
 ## MagicPods
 

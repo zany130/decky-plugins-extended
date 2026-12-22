@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:06:55.508173Z",
-  "item_count": 34,
+  "generated_at": "2026-12-22T12:04:53.212086Z",
+  "item_count": 35,
   "items": [
     {
       "artifact_sha256": "",
@@ -378,7 +378,7 @@
       "source_commit": ""
     },
     {
-      "artifact_sha256": "0709f3c7e5a4c5f2cf0ff94bd5ba480388ecb867715d902f64870f26f146f8d3",
+      "artifact_sha256": "c7a0e8cf6c06eec46d025ab669afd899168e8df0a8c682eb32dad5e048f492ec",
       "baseline_artifact_sha256": "1d8a520b499bb365dfb9ca87b03aaa0ba1afb4f57a6b1fc3b7b6183b5b53399e",
       "baseline_release": "v3.3.0",
       "changed_capabilities": [
@@ -400,20 +400,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "PASS_WITH_WARNINGS",
-      "first_seen_at": "2026-12-13T18:04:35.363979Z",
+      "first_seen_at": "2026-12-22T12:04:53.212086Z",
       "plugin_name": "PlayTime",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v3.3.4",
+      "release": "v3.3.5",
       "repository": "https://github.com/0u73r-h34v3n/SDH-PlayTime",
       "reviewer_attention_count": 2,
       "risk_score": 7,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "e721cc4d36be514a9fecf3b9a3d8adc419f7028c"
+      "source_commit": "9e0f50b81edf8790dfe0e42400f12e7675612471"
     },
     {
       "artifact_sha256": "6777682fca5e7f157baab257c96669cafa5483d362b393730b27bc61baa78ece",
@@ -716,7 +716,7 @@
       "source_commit": "d8b641c4595c1ac36668359334d230027aea9c45"
     },
     {
-      "artifact_sha256": "c18b1929921e64cecab26002d78097b3121b3c6a1f7578fb5252aeeda4c6864d",
+      "artifact_sha256": "26cab190622852743dd784f0b993adaab6e5bf2d4ccc60cfb2ee54183210123b",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -766,20 +766,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-22T00:06:55.508173Z",
+      "first_seen_at": "2026-12-22T12:04:53.212086Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.116.0",
+      "release": "panel-de-control-v0.116.1",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
       "risk_score": 1142,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "308390597d9785bcf31864049e799254156be94e"
+      "source_commit": "e917b71273571bee6d1ee2901c6973fc056eb1f5"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1132,6 +1132,44 @@
       "source_commit": "4787eec786d172b8aa44cbefd51e63410a96e7c8"
     },
     {
+      "artifact_sha256": "c70bfa31fd5c0a10896f8fa306dd0ff05494292b9e60ea143d62afb11b74c97d",
+      "baseline_artifact_sha256": "7d8257c26a06da2aa4b44a154fc2ea505cf69b09478044a7dd6f8ac3f642274e",
+      "baseline_release": "2.0.0",
+      "changed_capabilities": [
+        {
+          "id": "known_vulnerabilities",
+          "reviewer_attention": true,
+          "status_change": "newly_observed",
+          "summary": "not_observed -> observed; rule profile +1/-0",
+          "title": "Known vulnerabilities"
+        },
+        {
+          "id": "source_release_integrity",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "source/release difference profile changed",
+          "title": "Published release versus source"
+        }
+      ],
+      "comparison_status": "compared",
+      "error_count": 0,
+      "final_classification": "MANUAL_REVIEW",
+      "first_seen_at": "2026-12-22T12:04:53.212086Z",
+      "plugin_name": "MagicBlack",
+      "priority": "high",
+      "reasons": [
+        "new_artifact",
+        "security_delta"
+      ],
+      "release": "2.0.3",
+      "repository": "https://github.com/steam3d/MagicBlackDecky",
+      "reviewer_attention_count": 2,
+      "risk_score": 52,
+      "same_artifact": false,
+      "scanner_failures": [],
+      "source_commit": "2004bc50443a3be88755eef1e786d0e11bb76ebe"
+    },
+    {
       "artifact_sha256": "410411a41fd8449cabc65ce97c0501a72ec5e9e3ede4eb3d31e3d57d5853348a",
       "baseline_artifact_sha256": "bbd64bc92b1409d2bfd1535634c6d3b35ca75eeba8daef1d3dfcac7a9f33389e",
       "baseline_release": "2.0.15",
@@ -1459,5 +1497,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50931181423"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/51052180659"
 }
