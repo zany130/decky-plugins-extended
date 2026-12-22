@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **34** — critical 5, high 21, normal 8.
-Generated: `2026-12-21T18:05:14.341301Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50864332854
+Generated: `2026-12-22T00:06:55.508173Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/50931181423
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -13,14 +13,14 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **HIGH** | PlayTime | v3.3.4 / `0709f3c7e5a4` | v3.3.0 / `1d8a520b499b` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Metadata | v0.8.1 / `70538c404380` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Metadata | v0.9.0 / `a5a4f8ede8a1` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | SDH-Ludusavi | v0.5.4 / `b1c9fd32ec4a` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | ThemeDeck | v4.0.0 / `9a2bd31bf4a9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.115.0 / `81638e23c5ee` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.116.0 / `c18b1929921e` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.56.0 / `0377c9fd4b14` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
@@ -158,10 +158,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Metadata
 
 - Repository: `https://github.com/beallio/Decky-Metadata`
-- Candidate: `v0.8.1` — `70538c404380a9b05ba060830d5173b0985eb2e07589ba14e22c840c3a17e068`
+- Candidate: `v0.9.0` — `a5a4f8ede8a1a0f0b8d11c2441c1ae4e9df19603c943afa33cd39d22a0ce95e9`
 - Classification: **MANUAL\_REVIEW** (risk 237)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-18T06:05:28.851970Z`
+- First seen: `2026-12-22T00:06:55.508173Z`
 - Accepted baseline: `v0.3.6` — `0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +3/-0 — **review**
@@ -242,10 +242,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.115.0` — `81638e23c5ee917ef70223c6014f992de830f01748651ceb4c06cc5b544bb131`
-- Classification: **MANUAL\_REVIEW** (risk 1117)
+- Candidate: `panel-de-control-v0.116.0` — `c18b1929921e64cecab26002d78097b3121b3c6a1f7578fb5252aeeda4c6864d`
+- Classification: **MANUAL\_REVIEW** (risk 1142)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-20T00:06:06.258437Z`
+- First seen: `2026-12-22T00:06:55.508173Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**

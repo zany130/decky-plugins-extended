@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:05:14.341301Z",
+  "generated_at": "2026-12-22T00:06:55.508173Z",
   "item_count": 34,
   "items": [
     {
@@ -454,7 +454,7 @@
       "source_commit": "2d21d198de1ad4b3a5cf5c4110a282f668aae3d7"
     },
     {
-      "artifact_sha256": "70538c404380a9b05ba060830d5173b0985eb2e07589ba14e22c840c3a17e068",
+      "artifact_sha256": "a5a4f8ede8a1a0f0b8d11c2441c1ae4e9df19603c943afa33cd39d22a0ce95e9",
       "baseline_artifact_sha256": "0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5",
       "baseline_release": "v0.3.6",
       "changed_capabilities": [
@@ -490,20 +490,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-18T06:05:28.851970Z",
+      "first_seen_at": "2026-12-22T00:06:55.508173Z",
       "plugin_name": "Decky Metadata",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.8.1",
+      "release": "v0.9.0",
       "repository": "https://github.com/beallio/Decky-Metadata",
       "reviewer_attention_count": 4,
       "risk_score": 237,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "f23f6687f63062d4ea286f4aaf48d560b7439d36"
+      "source_commit": "3b6abfad7a17d8361ecebb61da9831375d97e533"
     },
     {
       "artifact_sha256": "a8eacfa7a177187ed3be5ba45e1ef6db5dec32221e45a7fe931916feede09617",
@@ -716,7 +716,7 @@
       "source_commit": "d8b641c4595c1ac36668359334d230027aea9c45"
     },
     {
-      "artifact_sha256": "81638e23c5ee917ef70223c6014f992de830f01748651ceb4c06cc5b544bb131",
+      "artifact_sha256": "c18b1929921e64cecab26002d78097b3121b3c6a1f7578fb5252aeeda4c6864d",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -766,20 +766,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-20T00:06:06.258437Z",
+      "first_seen_at": "2026-12-22T00:06:55.508173Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.115.0",
+      "release": "panel-de-control-v0.116.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
-      "risk_score": 1117,
+      "risk_score": 1142,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "2b273b5a9078511b3f4097d8ddea98f23785e5e5"
+      "source_commit": "308390597d9785bcf31864049e799254156be94e"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1459,5 +1459,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50864332854"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/50931181423"
 }
