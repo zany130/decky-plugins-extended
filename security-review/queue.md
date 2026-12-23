@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-22T18:04:36.663427Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51130354658
+Generated: `2026-12-23T00:05:47.771147Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51203960156
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,10 +20,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.116.1 / `26cab1906228` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.118.1 / `f1d40a49b061` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.56.0 / `0377c9fd4b14` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.56.1 / `5a796fc09c3b` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.51.0 / `4da92e7e380a` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
@@ -243,15 +243,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.116.1` — `26cab190622852743dd784f0b993adaab6e5bf2d4ccc60cfb2ee54183210123b`
-- Classification: **MANUAL\_REVIEW** (risk 1142)
+- Candidate: `panel-de-control-v0.118.1` — `f1d40a49b061f672d4fa0f612c5505c3007f3754a54d8b938f900dba32254158`
+- Classification: **MANUAL\_REVIEW** (risk 1167)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-22T12:04:53.212086Z`
+- First seen: `2026-12-23T00:05:47.771147Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
-  - **Native executable code:** native binaries +2/-0 — **review**
-  - **Network communication:** network destinations +45/-0 — **review**
+  - **Native executable code:** native binaries +3/-0 — **review**
+  - **Network communication:** network destinations +46/-0 — **review**
   - **Persistence and automatic startup:** rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +3/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +1/-0 — **review**
@@ -287,10 +287,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.56.0` — `0377c9fd4b146fb96b38b2fd54fed807001ecce0b6adeaf248833304efb31d46`
+- Candidate: `v1.56.1` — `5a796fc09c3bd485c7b2b0cf30627e856f37e4cfab398e053af0b9702ec1ef87`
 - Classification: **MANUAL\_REVIEW** (risk 922)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-20T00:06:06.258437Z`
+- First seen: `2026-12-23T00:05:47.771147Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +8/-3 — **review**
