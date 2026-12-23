@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-23T00:05:47.771147Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51203960156
+Generated: `2026-12-23T18:05:39.035716Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51401321407
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -15,8 +15,8 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Metadata | v0.9.0 / `a5a4f8ede8a1` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
-| **HIGH** | SDH-Ludusavi | v0.5.4 / `b1c9fd32ec4a` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | ThemeDeck | v4.1.0 / `ab0c936a76d5` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | SDH-Ludusavi | v0.5.5 / `287a1b96babc` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | ThemeDeck | v4.1.1 / `6735d4f6dcc9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
@@ -25,9 +25,9 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.56.1 / `5a796fc09c3b` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.51.0 / `4da92e7e380a` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.52.0 / `4c45ce15065c` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Deck Shelves | v3.5.0 / `34ebe9b07562` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Deck Shelves | v3.5.1 / `c4a919f46d03` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.25 / `410411a41fd8` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
@@ -184,10 +184,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## SDH-Ludusavi
 
 - Repository: `https://github.com/beallio/SDH-Ludusavi`
-- Candidate: `v0.5.4` — `b1c9fd32ec4aea66f1bad14181cca92598c2521a45d44815de50b8292027f006`
+- Candidate: `v0.5.5` — `287a1b96babcdf50afb6d40a8ad2fc75625ae679ffcb54eb6b2ba2918b706067`
 - Classification: **MANUAL\_REVIEW** (risk 47)
 - Comparison: `compared`; reviewer-attention changes: 5
-- First seen: `2026-12-17T12:05:00.635501Z`
+- First seen: `2026-12-23T18:05:39.035716Z`
 - Accepted baseline: `v0.4.3` — `28171f4a10398c75f228112aa607529691804547e8c85eb518e7f015f3a26355`
 - Capability changes:
   - **Command and process execution:** rule profile +0/-1 — **review**
@@ -199,10 +199,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## ThemeDeck
 
 - Repository: `https://github.com/BrenticusMaximus/ThemeDeck`
-- Candidate: `v4.1.0` — `ab0c936a76d57bffa2dafab13e89a0a197d5e695187b3e1ffee7a3e701363215`
+- Candidate: `v4.1.1` — `6735d4f6dcc96301d02dd313744bb6ea4c21f10691464b0cb47ad5a26b4c34d5`
 - Classification: **MANUAL\_REVIEW** (risk 87)
 - Comparison: `compared`; reviewer-attention changes: 1
-- First seen: `2026-12-22T18:04:36.663427Z`
+- First seen: `2026-12-23T18:05:39.035716Z`
 - Accepted baseline: `v3.0.1` — `92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585`
 - Capability changes:
   - **Command and process execution:** rule profile +1/-0 — **review**
@@ -312,10 +312,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.51.0` — `4da92e7e380a7381d866ca0a00ce8e8882e914b54effa9e0d72d4fde0d473606`
-- Classification: **MANUAL\_REVIEW** (risk 477)
+- Candidate: `v0.52.0` — `4c45ce15065c4b9b0713e0327f7c25944cdd78edfc6b61735980daae3245aa3a`
+- Classification: **MANUAL\_REVIEW** (risk 507)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-21T18:05:14.341301Z`
+- First seen: `2026-12-23T18:05:39.035716Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
@@ -342,10 +342,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Deck Shelves
 
 - Repository: `https://github.com/santojon/Deck-Shelves`
-- Candidate: `v3.5.0` — `34ebe9b075624b32e93380786939e6c48ee4767161dd5b8ebc77c361e5770b9d`
+- Candidate: `v3.5.1` — `c4a919f46d03345ab6205fef679a8c8b84c990811cae242793aea1eb6245d0f8`
 - Classification: **MANUAL\_REVIEW** (risk 67)
 - Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-12-22T18:04:36.663427Z`
+- First seen: `2026-12-23T18:05:39.035716Z`
 - Accepted baseline: `v3.1.0` — `71a7c6d4f53eebbcd86d2d0e7563945bb4154b92edcc68e33af8caa7fde2e8d9`
 - Capability changes:
   - **Command and process execution:** rule profile +0/-1 — **review**
