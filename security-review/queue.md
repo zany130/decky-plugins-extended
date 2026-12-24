@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-24T12:04:43.374200Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51580677927
+Generated: `2026-12-24T18:03:57.513699Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51639666812
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -26,8 +26,8 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Steamcord | v1.56.1 / `5a796fc09c3b` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.53.0 / `7e88dff58381` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Deck Shelves | v3.5.1 / `c4a919f46d03` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Vibrance HDR | 2.0.0 / `ca5186a49df0` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Deck Shelves | v3.5.2 / `1747f29caf83` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.25 / `410411a41fd8` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | RetroDECKY | v1.2.0 / `070d8850fcac` | v1.1.0 / `344fb7a08202` | MANUAL\_REVIEW | new artifact, security delta |
@@ -328,29 +328,30 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Vibrance HDR
 
 - Repository: `https://github.com/Rayekkk/DeckyVibranceHDR`
-- Candidate: `1.4.0` — `0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361`
-- Classification: **MANUAL\_REVIEW** (risk 102)
-- Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-09T00:08:06.194972Z`
+- Candidate: `2.0.0` — `ca5186a49df089f9c777653587aea65b939440dbecb1e48f12a13c73f6f46def`
+- Classification: **MANUAL\_REVIEW** (risk 77)
+- Comparison: `compared`; reviewer-attention changes: 5
+- First seen: `2026-12-24T18:03:57.513699Z`
 - Accepted baseline: `1.0.1` — `8bbf5601ea5b9e9865329773f05e7a9a8e8496303a6bb447a7da5a00c61407de`
 - Capability changes:
-  - **Command and process execution:** rule profile +3/-0 — **review**
-  - **Network communication:** network destinations +1/-1 — **review**
-  - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
-  - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +0/-1 — **review**
+  - **Command and process execution:** rule profile +1/-1 — **review**
+  - **Native executable code:** not\_observed -\> observed; native binaries +2/-0; rule profile +2/-0 — **review**
+  - **Network communication:** network destinations +6/-2 — **review**
+  - **Persistence and automatic startup:** observed -\> not\_observed; rule profile +0/-1 — **review**
+  - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +1/-1 — **review**
 
 ## Deck Shelves
 
 - Repository: `https://github.com/santojon/Deck-Shelves`
-- Candidate: `v3.5.1` — `c4a919f46d03345ab6205fef679a8c8b84c990811cae242793aea1eb6245d0f8`
-- Classification: **MANUAL\_REVIEW** (risk 67)
+- Candidate: `v3.5.2` — `1747f29caf83fab7c05e9c511fae50a0d848ee42604560f8f6171bf89498400a`
+- Classification: **MANUAL\_REVIEW** (risk 82)
 - Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-12-23T18:05:39.035716Z`
+- First seen: `2026-12-24T18:03:57.513699Z`
 - Accepted baseline: `v3.1.0` — `71a7c6d4f53eebbcd86d2d0e7563945bb4154b92edcc68e33af8caa7fde2e8d9`
 - Capability changes:
   - **Command and process execution:** rule profile +0/-1 — **review**
   - **Network communication:** network destinations +7/-3 — **review**
-  - **Privileged and system-level access:** not\_observed -\> observed; rule profile +1/-0 — **review**
+  - **Privileged and system-level access:** not\_observed -\> observed; rule profile +2/-0 — **review**
 
 ## MagicBlack
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:04:43.374200Z",
+  "generated_at": "2026-12-24T18:03:57.513699Z",
   "item_count": 35,
   "items": [
     {
@@ -1035,7 +1035,7 @@
       "source_commit": "4abcf0a760802d444469a014be1e774c16dbd9ca"
     },
     {
-      "artifact_sha256": "0631fd7dbaa91d5a7ce37a300aef8f0ac6c1ba5571fc82c1a078abd835526361",
+      "artifact_sha256": "ca5186a49df089f9c777653587aea65b939440dbecb1e48f12a13c73f6f46def",
       "baseline_artifact_sha256": "8bbf5601ea5b9e9865329773f05e7a9a8e8496303a6bb447a7da5a00c61407de",
       "baseline_release": "1.0.1",
       "changed_capabilities": [
@@ -1043,51 +1043,58 @@
           "id": "command_execution",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "rule profile +3/-0",
+          "summary": "rule profile +1/-1",
           "title": "Command and process execution"
+        },
+        {
+          "id": "native_code",
+          "reviewer_attention": true,
+          "status_change": "newly_observed",
+          "summary": "not_observed -> observed; native binaries +2/-0; rule profile +2/-0",
+          "title": "Native executable code"
         },
         {
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +1/-1",
+          "summary": "network destinations +6/-2",
           "title": "Network communication"
         },
         {
-          "id": "sensitive_data_access",
+          "id": "persistence",
           "reviewer_attention": true,
-          "status_change": "newly_observed",
-          "summary": "not_observed -> observed; rule profile +1/-0",
-          "title": "Credentials and sensitive data"
+          "status_change": "no_longer_observed",
+          "summary": "observed -> not_observed; rule profile +0/-1",
+          "title": "Persistence and automatic startup"
         },
         {
           "id": "source_release_integrity",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "source/release difference profile changed (1 count change(s)); rule profile +0/-1",
+          "summary": "source/release difference profile changed (1 count change(s)); rule profile +1/-1",
           "title": "Published release versus source"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-09T00:08:06.194972Z",
+      "first_seen_at": "2026-12-24T18:03:57.513699Z",
       "plugin_name": "Decky Vibrance HDR",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "1.4.0",
+      "release": "2.0.0",
       "repository": "https://github.com/Rayekkk/DeckyVibranceHDR",
-      "reviewer_attention_count": 4,
-      "risk_score": 102,
+      "reviewer_attention_count": 5,
+      "risk_score": 77,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "f3670758c161dfc9c782f44d69fe6079751c2359"
+      "source_commit": "a626a39887e87aaf54da981273876420b8dd38f2"
     },
     {
-      "artifact_sha256": "c4a919f46d03345ab6205fef679a8c8b84c990811cae242793aea1eb6245d0f8",
+      "artifact_sha256": "1747f29caf83fab7c05e9c511fae50a0d848ee42604560f8f6171bf89498400a",
       "baseline_artifact_sha256": "71a7c6d4f53eebbcd86d2d0e7563945bb4154b92edcc68e33af8caa7fde2e8d9",
       "baseline_release": "v3.1.0",
       "changed_capabilities": [
@@ -1109,27 +1116,27 @@
           "id": "privileged_system_access",
           "reviewer_attention": true,
           "status_change": "newly_observed",
-          "summary": "not_observed -> observed; rule profile +1/-0",
+          "summary": "not_observed -> observed; rule profile +2/-0",
           "title": "Privileged and system-level access"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-23T18:05:39.035716Z",
+      "first_seen_at": "2026-12-24T18:03:57.513699Z",
       "plugin_name": "Deck Shelves",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v3.5.1",
+      "release": "v3.5.2",
       "repository": "https://github.com/santojon/Deck-Shelves",
       "reviewer_attention_count": 3,
-      "risk_score": 67,
+      "risk_score": 82,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "01f36d60795a9bfc0c244907998648ca30656794"
+      "source_commit": "2e655eddfcd651c75baf1a2781c5d4bd75108a9f"
     },
     {
       "artifact_sha256": "c70bfa31fd5c0a10896f8fa306dd0ff05494292b9e60ea143d62afb11b74c97d",
@@ -1497,5 +1504,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/51580677927"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/51639666812"
 }
