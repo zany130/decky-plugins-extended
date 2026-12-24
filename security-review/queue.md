@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-23T18:05:39.035716Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51401321407
+Generated: `2026-12-24T00:07:05.229488Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51469271892
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -13,10 +13,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **CRITICAL** | https://github.com/xXJSONDeruloXx/Decky-bionic-fg |  / `unavailable` | v0.1.6 / `d3758997fc9b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **HIGH** | PlayTime | v3.3.5 / `c7a0e8cf6c06` | v3.3.0 / `1d8a520b499b` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Metadata | v0.9.0 / `a5a4f8ede8a1` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Metadata | v0.9.1 / `e0f3c1773632` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | SDH-Ludusavi | v0.5.5 / `287a1b96babc` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | ThemeDeck | v4.1.1 / `6735d4f6dcc9` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | ThemeDeck | v4.2.0 / `44f39891abd5` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
@@ -40,7 +40,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **NORMAL** | CheatDeck | v2.1.0 / `7100e9cf75b0` | v2.0.0 / `32e2931f9ca8` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
-| **NORMAL** | RSM-Decky | v1.0.2 / `477ce6aff665` | v1.0.1 / `039a603b75ef` | MANUAL\_REVIEW | new artifact |
+| **NORMAL** | RSM-Decky | v1.0.3 / `f3658cb8c4a7` | v1.0.1 / `039a603b75ef` | MANUAL\_REVIEW | new artifact |
 
 ## https://github.com/Rayekkk/LeGo-Vibe-Control
 
@@ -159,10 +159,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Metadata
 
 - Repository: `https://github.com/beallio/Decky-Metadata`
-- Candidate: `v0.9.0` — `a5a4f8ede8a1a0f0b8d11c2441c1ae4e9df19603c943afa33cd39d22a0ce95e9`
+- Candidate: `v0.9.1` — `e0f3c1773632ec842f07e932a591e39676982c5a1729944e470dc5c8ebc540bb`
 - Classification: **MANUAL\_REVIEW** (risk 237)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-22T00:06:55.508173Z`
+- First seen: `2026-12-24T00:07:05.229488Z`
 - Accepted baseline: `v0.3.6` — `0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +3/-0 — **review**
@@ -199,10 +199,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## ThemeDeck
 
 - Repository: `https://github.com/BrenticusMaximus/ThemeDeck`
-- Candidate: `v4.1.1` — `6735d4f6dcc96301d02dd313744bb6ea4c21f10691464b0cb47ad5a26b4c34d5`
+- Candidate: `v4.2.0` — `44f39891abd5e7a86712e73524ccc04c302f0d098c7d3f0ad1c806a14c917d8c`
 - Classification: **MANUAL\_REVIEW** (risk 87)
 - Comparison: `compared`; reviewer-attention changes: 1
-- First seen: `2026-12-23T18:05:39.035716Z`
+- First seen: `2026-12-24T00:07:05.229488Z`
 - Accepted baseline: `v3.0.1` — `92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585`
 - Capability changes:
   - **Command and process execution:** rule profile +1/-0 — **review**
@@ -485,9 +485,9 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## RSM-Decky
 
 - Repository: `https://github.com/zany130/RSM-Decky`
-- Candidate: `v1.0.2` — `477ce6aff6651b71a30282015ab780d2547f9d4c553b4c7ae32ce8df382dafb6`
+- Candidate: `v1.0.3` — `f3658cb8c4a737b3faf0084afe32a215e5f61b7435a99a8e1f9df9ec346a501f`
 - Classification: **MANUAL\_REVIEW** (risk 157)
 - Comparison: `compared`; reviewer-attention changes: 0
-- First seen: `2026-12-18T00:06:49.584505Z`
+- First seen: `2026-12-24T00:07:05.229488Z`
 - Accepted baseline: `v1.0.1` — `039a603b75ef5d7d5b8aac0b8172069e15e607e563256932ac36f8ed5c368a61`
 - Capability changes: none observed in the comparison model.

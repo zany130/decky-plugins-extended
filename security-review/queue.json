@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:05:39.035716Z",
+  "generated_at": "2026-12-24T00:07:05.229488Z",
   "item_count": 35,
   "items": [
     {
@@ -454,7 +454,7 @@
       "source_commit": "2d21d198de1ad4b3a5cf5c4110a282f668aae3d7"
     },
     {
-      "artifact_sha256": "a5a4f8ede8a1a0f0b8d11c2441c1ae4e9df19603c943afa33cd39d22a0ce95e9",
+      "artifact_sha256": "e0f3c1773632ec842f07e932a591e39676982c5a1729944e470dc5c8ebc540bb",
       "baseline_artifact_sha256": "0d856632d8a48a93f9886bb4f4bc7270bf64f21d1dce23c208a978e45d94fda5",
       "baseline_release": "v0.3.6",
       "changed_capabilities": [
@@ -490,20 +490,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-22T00:06:55.508173Z",
+      "first_seen_at": "2026-12-24T00:07:05.229488Z",
       "plugin_name": "Decky Metadata",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.9.0",
+      "release": "v0.9.1",
       "repository": "https://github.com/beallio/Decky-Metadata",
       "reviewer_attention_count": 4,
       "risk_score": 237,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "3b6abfad7a17d8361ecebb61da9831375d97e533"
+      "source_commit": "95d4e6ca3506b7a72cbe72d7764f4003e3ab30e7"
     },
     {
       "artifact_sha256": "a8eacfa7a177187ed3be5ba45e1ef6db5dec32221e45a7fe931916feede09617",
@@ -596,7 +596,7 @@
       "source_commit": "21e53d3aa1ac49e6c30abb41ad6ef17568b09e58"
     },
     {
-      "artifact_sha256": "6735d4f6dcc96301d02dd313744bb6ea4c21f10691464b0cb47ad5a26b4c34d5",
+      "artifact_sha256": "44f39891abd5e7a86712e73524ccc04c302f0d098c7d3f0ad1c806a14c917d8c",
       "baseline_artifact_sha256": "92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585",
       "baseline_release": "v3.0.1",
       "changed_capabilities": [
@@ -611,20 +611,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-23T18:05:39.035716Z",
+      "first_seen_at": "2026-12-24T00:07:05.229488Z",
       "plugin_name": "ThemeDeck",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v4.1.1",
+      "release": "v4.2.0",
       "repository": "https://github.com/BrenticusMaximus/ThemeDeck",
       "reviewer_attention_count": 1,
       "risk_score": 87,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "8bab0b34f43ece342246bad21e4759070f278f09"
+      "source_commit": "8239c2378cfc7639b723d1e826f847b35537c6a6"
     },
     {
       "artifact_sha256": "7ebadc4bfd0eeec84b9d4d39dfcae39f893fe05e80521caf431a8f4fafde54de",
@@ -1474,28 +1474,28 @@
       "source_commit": "c2204dfc2a1234ea12fa3e24cb18fe5eec883221"
     },
     {
-      "artifact_sha256": "477ce6aff6651b71a30282015ab780d2547f9d4c553b4c7ae32ce8df382dafb6",
+      "artifact_sha256": "f3658cb8c4a737b3faf0084afe32a215e5f61b7435a99a8e1f9df9ec346a501f",
       "baseline_artifact_sha256": "039a603b75ef5d7d5b8aac0b8172069e15e607e563256932ac36f8ed5c368a61",
       "baseline_release": "v1.0.1",
       "changed_capabilities": [],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-18T00:06:49.584505Z",
+      "first_seen_at": "2026-12-24T00:07:05.229488Z",
       "plugin_name": "RSM-Decky",
       "priority": "normal",
       "reasons": [
         "new_artifact"
       ],
-      "release": "v1.0.2",
+      "release": "v1.0.3",
       "repository": "https://github.com/zany130/RSM-Decky",
       "reviewer_attention_count": 0,
       "risk_score": 157,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "a3a1e3dae1def4c4256135dc77fb04e65e516c65"
+      "source_commit": "408e335d09f3d3238344d21c0e2adc8968297b2b"
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/51401321407"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/51469271892"
 }
