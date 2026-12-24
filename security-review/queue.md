@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-24T00:07:05.229488Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51469271892
+Generated: `2026-12-24T12:04:43.374200Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51580677927
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.56.1 / `5a796fc09c3b` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.52.0 / `4c45ce15065c` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.53.0 / `7e88dff58381` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 1.4.0 / `0631fd7dbaa9` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.5.1 / `c4a919f46d03` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
@@ -312,10 +312,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.52.0` — `4c45ce15065c4b9b0713e0327f7c25944cdd78edfc6b61735980daae3245aa3a`
+- Candidate: `v0.53.0` — `7e88dff583816b34d5cf1474895699f55b13f6c0c39a3068162fa8bd41daf418`
 - Classification: **MANUAL\_REVIEW** (risk 507)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-23T18:05:39.035716Z`
+- First seen: `2026-12-24T12:04:43.374200Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
