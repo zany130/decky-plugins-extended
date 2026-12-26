@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-25T12:04:39.533708Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51781862691
+Generated: `2026-12-26T00:05:34.923036Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/51868095867
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Steamcord | v1.56.1 / `5a796fc09c3b` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.53.0 / `7e88dff58381` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Decky Vibrance HDR | 2.0.0 / `ca5186a49df0` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Decky Vibrance HDR | 2.0.1 / `b3006ecdc349` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.5.2 / `1747f29caf83` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicPods | 2.0.25 / `410411a41fd8` | 2.0.15 / `bbd64bc92b14` | MANUAL\_REVIEW | new artifact, security delta |
@@ -328,10 +328,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Decky Vibrance HDR
 
 - Repository: `https://github.com/Rayekkk/DeckyVibranceHDR`
-- Candidate: `2.0.0` — `ca5186a49df089f9c777653587aea65b939440dbecb1e48f12a13c73f6f46def`
+- Candidate: `2.0.1` — `b3006ecdc34933b69d0518492d5344cb248a08f4f0042fc3dab7faede6fd6f38`
 - Classification: **MANUAL\_REVIEW** (risk 77)
 - Comparison: `compared`; reviewer-attention changes: 5
-- First seen: `2026-12-24T18:03:57.513699Z`
+- First seen: `2026-12-26T00:05:34.923036Z`
 - Accepted baseline: `1.0.1` — `8bbf5601ea5b9e9865329773f05e7a9a8e8496303a6bb447a7da5a00c61407de`
 - Capability changes:
   - **Command and process execution:** rule profile +1/-1 — **review**
