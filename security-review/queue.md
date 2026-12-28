@@ -1,11 +1,12 @@
 # Security Review Queue
 
-Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-28T12:05:39.625273Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52290714695
+Pending artifacts: **36** — critical 6, high 22, normal 8.
+Generated: `2026-12-28T18:04:03.528469Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52353432815
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
+| **CRITICAL** | Decky Translator | 1.0.0 / `5a6877dbc93b` | 0.9.1 / `f0bb88e7f688` | BLOCK | blocked by policy, new artifact, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo-Vibe-Control |  / `unavailable` | 1.5.0 / `adda3be351c1` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGo2BrightnessFix |  / `unavailable` | 2.0.0 / `596dde0f5811` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
 | **CRITICAL** | https://github.com/Rayekkk/LeGoTDP |  / `unavailable` | 1.6.1 / `2bccb912292b` | AUDIT\_ERROR | audit error, artifact identity unavailable, security delta |
@@ -41,6 +42,20 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | Pause Games | 20261018022616 / `e887da0d13fc` | 20260723060434 / `18b90ac01253` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | RSM-Decky | v1.0.3 / `f3658cb8c4a7` | v1.0.1 / `039a603b75ef` | MANUAL\_REVIEW | new artifact |
+
+## Decky Translator
+
+- Repository: `https://github.com/cat-in-a-box/Decky-Translator`
+- Candidate: `1.0.0` — `5a6877dbc93b33ece7ebe703aabff0805e5b1df51cfd23df6cba0bc7abc815f4`
+- Classification: **BLOCK** (risk 1219)
+- Comparison: `compared`; reviewer-attention changes: 4
+- First seen: `2026-12-28T18:04:03.528469Z`
+- Accepted baseline: `0.9.1` — `f0bb88e7f688afa7bbb887bc3cec0bbfb58a96b0c99b4a0fea3b252df73bb4dd`
+- Capability changes:
+  - **Command and process execution:** rule profile +1/-0 — **review**
+  - **Known vulnerabilities:** rule profile +49/-0 — **review**
+  - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +1/-0 — **review**
+  - **Network communication:** network destinations +0/-3 — **review**
 
 ## https://github.com/Rayekkk/LeGo-Vibe-Control
 
