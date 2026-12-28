@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:04:23.284300Z",
+  "generated_at": "2026-12-28T00:11:25.508724Z",
   "item_count": 35,
   "items": [
     {
@@ -537,7 +537,7 @@
       "source_commit": "83bde90ceaff3e164e814cd417def80375a2e85a"
     },
     {
-      "artifact_sha256": "287a1b96babcdf50afb6d40a8ad2fc75625ae679ffcb54eb6b2ba2918b706067",
+      "artifact_sha256": "8bd9c2b1b53f4709f1e2a7519c4d461854d79d13861d480d6a44e8d44b19e039",
       "baseline_artifact_sha256": "28171f4a10398c75f228112aa607529691804547e8c85eb518e7f015f3a26355",
       "baseline_release": "v0.4.3",
       "changed_capabilities": [
@@ -580,20 +580,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-23T18:05:39.035716Z",
+      "first_seen_at": "2026-12-28T00:11:25.508724Z",
       "plugin_name": "SDH-Ludusavi",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.5.5",
+      "release": "v0.5.6",
       "repository": "https://github.com/beallio/SDH-Ludusavi",
       "reviewer_attention_count": 5,
       "risk_score": 47,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "21e53d3aa1ac49e6c30abb41ad6ef17568b09e58"
+      "source_commit": "f6ce192b25b43679df058e7a144997a54cc99a31"
     },
     {
       "artifact_sha256": "f90b27bd3d79fa60314b151f1c1703ed2d2900fd1397fbe722cf963b4716ebb0",
@@ -1504,5 +1504,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52149114451"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52192067794"
 }

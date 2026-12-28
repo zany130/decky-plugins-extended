@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **35** — critical 5, high 22, normal 8.
-Generated: `2026-12-27T18:04:23.284300Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52149114451
+Generated: `2026-12-28T00:11:25.508724Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52192067794
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | steam-achievements | v1.2.6 / `6777682fca5e` | v1.2.3 / `4a698f9f7bf0` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Metadata | v0.9.2 / `920fc5b2f612` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
-| **HIGH** | SDH-Ludusavi | v0.5.5 / `287a1b96babc` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | SDH-Ludusavi | v0.5.6 / `8bd9c2b1b53f` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | ThemeDeck | v4.2.1 / `f90b27bd3d79` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
@@ -184,10 +184,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## SDH-Ludusavi
 
 - Repository: `https://github.com/beallio/SDH-Ludusavi`
-- Candidate: `v0.5.5` — `287a1b96babcdf50afb6d40a8ad2fc75625ae679ffcb54eb6b2ba2918b706067`
+- Candidate: `v0.5.6` — `8bd9c2b1b53f4709f1e2a7519c4d461854d79d13861d480d6a44e8d44b19e039`
 - Classification: **MANUAL\_REVIEW** (risk 47)
 - Comparison: `compared`; reviewer-attention changes: 5
-- First seen: `2026-12-23T18:05:39.035716Z`
+- First seen: `2026-12-28T00:11:25.508724Z`
 - Accepted baseline: `v0.4.3` — `28171f4a10398c75f228112aa607529691804547e8c85eb518e7f015f3a26355`
 - Capability changes:
   - **Command and process execution:** rule profile +0/-1 — **review**
