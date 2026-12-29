@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:04:29.338493Z",
+  "generated_at": "2026-12-29T18:04:51.062538Z",
   "item_count": 36,
   "items": [
     {
@@ -769,7 +769,7 @@
       "source_commit": "d8b641c4595c1ac36668359334d230027aea9c45"
     },
     {
-      "artifact_sha256": "4863009c4c258399060c0032aceaa9eea6594778382445b01822d3de41fa9a70",
+      "artifact_sha256": "7052147af8485b97ae11947989c4b57a8623ffd075f576b3e569e898af911699",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -819,20 +819,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-27T00:05:41.707287Z",
+      "first_seen_at": "2026-12-29T18:04:51.062538Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.119.1",
+      "release": "panel-de-control-v0.120.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
-      "risk_score": 1182,
+      "risk_score": 1197,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "a3c20cbadd8a8c5718499032831159d8b4828ea8"
+      "source_commit": "dd75ea497135daeb47fc3940831eea190aa0f8f6"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1557,5 +1557,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52516192455"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52580933549"
 }
