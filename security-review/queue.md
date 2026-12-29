@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **36** — critical 6, high 22, normal 8.
-Generated: `2026-12-28T18:04:03.528469Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52353432815
+Generated: `2026-12-29T12:04:29.338493Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52516192455
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Panel de Control | panel-de-control-v0.119.1 / `4863009c4c25` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Steamcord | v1.56.3 / `5c49d2f93e63` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Steamcord | v1.56.4 / `75db62b6f6fa` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Achievement Companion | v0.53.0 / `7e88dff58381` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 2.0.1 / `b3006ecdc349` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
@@ -302,10 +302,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Steamcord
 
 - Repository: `https://github.com/Necrosiak/Steamcord`
-- Candidate: `v1.56.3` — `5c49d2f93e63c265c32e0096d24dbdf8b2e3dc71c4b4a63424863ba7bceffd45`
+- Candidate: `v1.56.4` — `75db62b6f6faf660278890fae59421d7cdfd8998af605a21c50061d14dcc8fae`
 - Classification: **MANUAL\_REVIEW** (risk 922)
 - Comparison: `compared`; reviewer-attention changes: 4
-- First seen: `2026-12-28T12:05:39.625273Z`
+- First seen: `2026-12-29T12:04:29.338493Z`
 - Accepted baseline: `v1.21.1` — `4c0ca32204c25c741d03736199622d8ee6ed63fbca5c67ff7f321b7593348f38`
 - Capability changes:
   - **Network communication:** network destinations +8/-3 — **review**
