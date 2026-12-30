@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:05:17.594089Z",
+  "generated_at": "2026-12-30T18:05:19.254328Z",
   "item_count": 36,
   "items": [
     {
@@ -649,7 +649,7 @@
       "source_commit": "f6ce192b25b43679df058e7a144997a54cc99a31"
     },
     {
-      "artifact_sha256": "f90b27bd3d79fa60314b151f1c1703ed2d2900fd1397fbe722cf963b4716ebb0",
+      "artifact_sha256": "cdb368430c7e7f8e2818e01ae7c5f9ea7f578433471e149058ce9d9ef14e9ce9",
       "baseline_artifact_sha256": "92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585",
       "baseline_release": "v3.0.1",
       "changed_capabilities": [
@@ -659,25 +659,32 @@
           "status_change": "unchanged",
           "summary": "rule profile +1/-0",
           "title": "Command and process execution"
+        },
+        {
+          "id": "network_communication",
+          "reviewer_attention": true,
+          "status_change": "unchanged",
+          "summary": "network destinations +1/-0",
+          "title": "Network communication"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-27T18:04:23.284300Z",
+      "first_seen_at": "2026-12-30T18:05:19.254328Z",
       "plugin_name": "ThemeDeck",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v4.2.1",
+      "release": "v4.3.1",
       "repository": "https://github.com/BrenticusMaximus/ThemeDeck",
-      "reviewer_attention_count": 1,
+      "reviewer_attention_count": 2,
       "risk_score": 87,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "2032e13b2b7088d2d0623f3803a93397fb92f9a6"
+      "source_commit": "7411936139a3f22d697091f10b6426b9265bc362"
     },
     {
       "artifact_sha256": "7ebadc4bfd0eeec84b9d4d39dfcae39f893fe05e80521caf431a8f4fafde54de",
@@ -1022,7 +1029,7 @@
       "source_commit": "a2b4ae68054f46ca729b1c3057a28359965cea40"
     },
     {
-      "artifact_sha256": "7e88dff583816b34d5cf1474895699f55b13f6c0c39a3068162fa8bd41daf418",
+      "artifact_sha256": "59c75d85570b545aa3a5bf40d5c54810777f1d377439df5513b2f01df8dcf978",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -1044,7 +1051,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +47/-1",
+          "summary": "network destinations +53/-1",
           "title": "Network communication"
         },
         {
@@ -1072,20 +1079,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-24T12:04:43.374200Z",
+      "first_seen_at": "2026-12-30T18:05:19.254328Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.53.0",
+      "release": "v0.54.0",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
-      "risk_score": 507,
+      "risk_score": 542,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "4abcf0a760802d444469a014be1e774c16dbd9ca"
+      "source_commit": "0beba62f1aef1aaa053d6c84844023f9709d930b"
     },
     {
       "artifact_sha256": "b3006ecdc34933b69d0518492d5344cb248a08f4f0042fc3dab7faede6fd6f38",
@@ -1557,5 +1564,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52691388138"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52808368667"
 }
