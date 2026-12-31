@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:06:08.318696Z",
+  "generated_at": "2026-12-31T18:04:02.848993Z",
   "item_count": 36,
   "items": [
     {
@@ -649,7 +649,7 @@
       "source_commit": "f6ce192b25b43679df058e7a144997a54cc99a31"
     },
     {
-      "artifact_sha256": "cdb368430c7e7f8e2818e01ae7c5f9ea7f578433471e149058ce9d9ef14e9ce9",
+      "artifact_sha256": "768ac9bc70cc770d7c0c910ea7078e4501c323cd990917bce9083108aa834bd8",
       "baseline_artifact_sha256": "92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585",
       "baseline_release": "v3.0.1",
       "changed_capabilities": [
@@ -671,20 +671,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-30T18:05:19.254328Z",
+      "first_seen_at": "2026-12-31T18:04:02.848993Z",
       "plugin_name": "ThemeDeck",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v4.3.1",
+      "release": "v4.4.0",
       "repository": "https://github.com/BrenticusMaximus/ThemeDeck",
       "reviewer_attention_count": 2,
       "risk_score": 87,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "7411936139a3f22d697091f10b6426b9265bc362"
+      "source_commit": "3e790bdf3a2a1b4a3eabe9c9e15a63ea28ffc00a"
     },
     {
       "artifact_sha256": "7ebadc4bfd0eeec84b9d4d39dfcae39f893fe05e80521caf431a8f4fafde54de",
@@ -1564,5 +1564,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/52867050584"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53013165347"
 }

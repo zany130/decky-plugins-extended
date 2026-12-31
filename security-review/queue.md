@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **36** — critical 6, high 22, normal 8.
-Generated: `2026-12-31T00:06:08.318696Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/52867050584
+Generated: `2026-12-31T18:04:02.848993Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53013165347
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Decky Metadata | v0.9.2 / `920fc5b2f612` | v0.3.6 / `0d856632d8a4` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky UI Restored | v0.2.6 / `a8eacfa7a177` | v0.2.0 / `0c5e9cda3953` | PASS\_WITH\_WARNINGS | new artifact, security delta |
 | **HIGH** | SDH-Ludusavi | v0.5.6 / `8bd9c2b1b53f` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | ThemeDeck | v4.3.1 / `cdb368430c7e` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | ThemeDeck | v4.4.0 / `768ac9bc70cc` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
@@ -214,10 +214,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## ThemeDeck
 
 - Repository: `https://github.com/BrenticusMaximus/ThemeDeck`
-- Candidate: `v4.3.1` — `cdb368430c7e7f8e2818e01ae7c5f9ea7f578433471e149058ce9d9ef14e9ce9`
+- Candidate: `v4.4.0` — `768ac9bc70cc770d7c0c910ea7078e4501c323cd990917bce9083108aa834bd8`
 - Classification: **MANUAL\_REVIEW** (risk 87)
 - Comparison: `compared`; reviewer-attention changes: 2
-- First seen: `2026-12-30T18:05:19.254328Z`
+- First seen: `2026-12-31T18:04:02.848993Z`
 - Accepted baseline: `v3.0.1` — `92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585`
 - Capability changes:
   - **Command and process execution:** rule profile +1/-0 — **review**
