@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **36** — critical 6, high 22, normal 8.
-Generated: `2027-01-01T00:05:42.275012Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53059343649
+Generated: `2027-01-01T14:09:17.429192Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53149106375
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -20,13 +20,13 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | ThemeDeck | v4.5.3 / `7e092f811cac` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | MoonDeck | nightly / `9e53b56222cd` | unavailable | MANUAL\_REVIEW | baseline unavailable |
+| **HIGH** | MoonDeck | nightly / `0b86bde41805` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Panel de Control | panel-de-control-v0.121.0 / `a30e7c3a7aa1` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.57.0 / `fde2adb4d326` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.54.0 / `59c75d85570b` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.55.0 / `6a1dd976a4c8` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 2.0.1 / `b3006ecdc349` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.5.2 / `1747f29caf83` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
@@ -249,10 +249,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## MoonDeck
 
 - Repository: `https://github.com/FrogTheFrog/moondeck`
-- Candidate: `nightly` — `9e53b56222cde9e3f559d6bc01e6f7105489667573d0432ae011c98c195dfb91`
+- Candidate: `nightly` — `0b86bde41805746081c82ae45b5d057ac31bd969de794ad4a71b15139c0143a9`
 - Classification: **MANUAL\_REVIEW** (risk 7396)
 - Comparison: `baseline_not_found`; reviewer-attention changes: 0
-- First seen: `2026-12-21T12:05:28.326064Z`
+- First seen: `2027-01-01T14:09:17.429192Z`
 - Accepted baseline: unavailable
 - Capability changes: none observed in the comparison model.
 
@@ -328,15 +328,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.54.0` — `59c75d85570b545aa3a5bf40d5c54810777f1d377439df5513b2f01df8dcf978`
-- Classification: **MANUAL\_REVIEW** (risk 542)
+- Candidate: `v0.55.0` — `6a1dd976a4c8f2ae4142b59e0334dfa4e0e17a123cfd0daf9c0ff2d362ef22ee`
+- Classification: **MANUAL\_REVIEW** (risk 587)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-30T18:05:19.254328Z`
+- First seen: `2027-01-01T14:09:17.429192Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +53/-1 — **review**
+  - **Network communication:** network destinations +54/-1 — **review**
   - **Persistence and automatic startup:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +1/-0 — **review**

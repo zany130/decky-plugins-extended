@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:05:42.275012Z",
+  "generated_at": "2027-01-01T14:09:17.429192Z",
   "item_count": 36,
   "items": [
     {
@@ -754,14 +754,14 @@
       "source_commit": "9e4fb0211c89accebb3c24cec1a823b279d48abc"
     },
     {
-      "artifact_sha256": "9e53b56222cde9e3f559d6bc01e6f7105489667573d0432ae011c98c195dfb91",
+      "artifact_sha256": "0b86bde41805746081c82ae45b5d057ac31bd969de794ad4a71b15139c0143a9",
       "baseline_artifact_sha256": "",
       "baseline_release": "",
       "changed_capabilities": [],
       "comparison_status": "baseline_not_found",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-21T12:05:28.326064Z",
+      "first_seen_at": "2027-01-01T14:09:17.429192Z",
       "plugin_name": "MoonDeck",
       "priority": "high",
       "reasons": [
@@ -773,7 +773,7 @@
       "risk_score": 7396,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "d8b641c4595c1ac36668359334d230027aea9c45"
+      "source_commit": "382eea7299e3bbacacd3aa0b8db8768fdf267d2a"
     },
     {
       "artifact_sha256": "a30e7c3a7aa178984b0713e2c20bcbfbb48c140e6419246d07933438ba8a798d",
@@ -1029,7 +1029,7 @@
       "source_commit": "a2b4ae68054f46ca729b1c3057a28359965cea40"
     },
     {
-      "artifact_sha256": "59c75d85570b545aa3a5bf40d5c54810777f1d377439df5513b2f01df8dcf978",
+      "artifact_sha256": "6a1dd976a4c8f2ae4142b59e0334dfa4e0e17a123cfd0daf9c0ff2d362ef22ee",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -1051,7 +1051,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +53/-1",
+          "summary": "network destinations +54/-1",
           "title": "Network communication"
         },
         {
@@ -1079,20 +1079,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-30T18:05:19.254328Z",
+      "first_seen_at": "2027-01-01T14:09:17.429192Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.54.0",
+      "release": "v0.55.0",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
-      "risk_score": 542,
+      "risk_score": 587,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "0beba62f1aef1aaa053d6c84844023f9709d930b"
+      "source_commit": "d7964a3e0620a1aa0b826036c334a2711b34301c"
     },
     {
       "artifact_sha256": "b3006ecdc34933b69d0518492d5344cb248a08f4f0042fc3dab7faede6fd6f38",
@@ -1564,5 +1564,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53059343649"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53149106375"
 }
