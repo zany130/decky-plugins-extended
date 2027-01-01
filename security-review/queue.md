@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **36** — critical 6, high 22, normal 8.
-Generated: `2027-01-01T14:09:17.429192Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53149106375
+Generated: `2027-01-01T23:03:24.104394Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53212835079
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -19,14 +19,14 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | SDH-Ludusavi | v0.5.6 / `8bd9c2b1b53f` | v0.4.3 / `28171f4a1039` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | ThemeDeck | v4.5.3 / `7e092f811cac` | v3.0.1 / `92610937d8fd` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Tender | tender-v0.33.1 / `8e18ef0c3c6b` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Tender | tender-v0.33.2 / `ac681d7e2826` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `0b86bde41805` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.121.0 / `a30e7c3a7aa1` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.122.0 / `6bcc8106e67a` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.57.0 / `fde2adb4d326` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.55.0 / `6a1dd976a4c8` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.55.2 / `f4388acc2ffa` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 2.0.1 / `b3006ecdc349` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.5.2 / `1747f29caf83` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
@@ -236,10 +236,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Tender
 
 - Repository: `https://github.com/danielcopper/decky-romm-sync`
-- Candidate: `tender-v0.33.1` — `8e18ef0c3c6b4ca7147205031941da80f7acbc1ead3c0d58e98b742cac0dc77f`
+- Candidate: `tender-v0.33.2` — `ac681d7e2826c7121c72e00f5dfe8336d5137bf7d06229e3229705056f864d86`
 - Classification: **MANUAL\_REVIEW** (risk 184)
 - Comparison: `compared`; reviewer-attention changes: 3
-- First seen: `2026-11-17T15:06:41.268346Z`
+- First seen: `2027-01-01T23:03:24.104394Z`
 - Accepted baseline: `decky-romm-sync-v0.30.1` — `254a911f01e6c8d1c01deddbcfab4c0ee437e1bca3e28bf92d3b41ae0ab002db`
 - Capability changes:
   - **Command and process execution:** rule profile +1/-0 — **review**
@@ -259,15 +259,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.121.0` — `a30e7c3a7aa178984b0713e2c20bcbfbb48c140e6419246d07933438ba8a798d`
+- Candidate: `panel-de-control-v0.122.0` — `6bcc8106e67a399c8430fdc4a224659a2a11fa1c33b9e28a7f61f46d601c6b60`
 - Classification: **MANUAL\_REVIEW** (risk 1197)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2026-12-31T00:06:08.318696Z`
+- First seen: `2027-01-01T23:03:24.104394Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
   - **Native executable code:** native binaries +3/-0 — **review**
-  - **Network communication:** network destinations +46/-0 — **review**
+  - **Network communication:** network destinations +47/-0 — **review**
   - **Persistence and automatic startup:** rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +3/-0 — **review**
   - **Published release versus source:** source/release difference profile changed (1 count change(s)); rule profile +1/-0 — **review**
@@ -328,15 +328,15 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.55.0` — `6a1dd976a4c8f2ae4142b59e0334dfa4e0e17a123cfd0daf9c0ff2d362ef22ee`
-- Classification: **MANUAL\_REVIEW** (risk 587)
+- Candidate: `v0.55.2` — `f4388acc2ffa331b2e63377cb2286ac05b1280a68a70c7807b4946d37fb487a7`
+- Classification: **MANUAL\_REVIEW** (risk 602)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2027-01-01T14:09:17.429192Z`
+- First seen: `2027-01-01T23:03:24.104394Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
   - **Native executable code:** not\_observed -\> observed; native binaries +1/-0; rule profile +2/-0 — **review**
-  - **Network communication:** network destinations +54/-1 — **review**
+  - **Network communication:** network destinations +55/-1 — **review**
   - **Persistence and automatic startup:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Credentials and sensitive data:** not\_observed -\> observed; rule profile +1/-0 — **review**
   - **Published release versus source:** source/release difference profile changed; rule profile +1/-0 — **review**

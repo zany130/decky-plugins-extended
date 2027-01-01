@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:09:17.429192Z",
+  "generated_at": "2027-01-01T23:03:24.104394Z",
   "item_count": 36,
   "items": [
     {
@@ -709,7 +709,7 @@
       "source_commit": "81948d323a6a95251dab4d656b47ab57fabacc5b"
     },
     {
-      "artifact_sha256": "8e18ef0c3c6b4ca7147205031941da80f7acbc1ead3c0d58e98b742cac0dc77f",
+      "artifact_sha256": "ac681d7e2826c7121c72e00f5dfe8336d5137bf7d06229e3229705056f864d86",
       "baseline_artifact_sha256": "254a911f01e6c8d1c01deddbcfab4c0ee437e1bca3e28bf92d3b41ae0ab002db",
       "baseline_release": "decky-romm-sync-v0.30.1",
       "changed_capabilities": [
@@ -738,20 +738,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-11-17T15:06:41.268346Z",
+      "first_seen_at": "2027-01-01T23:03:24.104394Z",
       "plugin_name": "Tender",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "tender-v0.33.1",
+      "release": "tender-v0.33.2",
       "repository": "https://github.com/danielcopper/decky-romm-sync",
       "reviewer_attention_count": 3,
       "risk_score": 184,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "9e4fb0211c89accebb3c24cec1a823b279d48abc"
+      "source_commit": "3f92dbf78e8d122d5f018f82ae42704d98f04ccc"
     },
     {
       "artifact_sha256": "0b86bde41805746081c82ae45b5d057ac31bd969de794ad4a71b15139c0143a9",
@@ -776,7 +776,7 @@
       "source_commit": "382eea7299e3bbacacd3aa0b8db8768fdf267d2a"
     },
     {
-      "artifact_sha256": "a30e7c3a7aa178984b0713e2c20bcbfbb48c140e6419246d07933438ba8a798d",
+      "artifact_sha256": "6bcc8106e67a399c8430fdc4a224659a2a11fa1c33b9e28a7f61f46d601c6b60",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -798,7 +798,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +46/-0",
+          "summary": "network destinations +47/-0",
           "title": "Network communication"
         },
         {
@@ -826,20 +826,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-31T00:06:08.318696Z",
+      "first_seen_at": "2027-01-01T23:03:24.104394Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.121.0",
+      "release": "panel-de-control-v0.122.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
       "risk_score": 1197,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "5759e0ebffb9b54c8802932b09967e0105b614f3"
+      "source_commit": "fdc9c360b90fedb25acb9ca6755aad69373322ba"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1029,7 +1029,7 @@
       "source_commit": "a2b4ae68054f46ca729b1c3057a28359965cea40"
     },
     {
-      "artifact_sha256": "6a1dd976a4c8f2ae4142b59e0334dfa4e0e17a123cfd0daf9c0ff2d362ef22ee",
+      "artifact_sha256": "f4388acc2ffa331b2e63377cb2286ac05b1280a68a70c7807b4946d37fb487a7",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -1051,7 +1051,7 @@
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +54/-1",
+          "summary": "network destinations +55/-1",
           "title": "Network communication"
         },
         {
@@ -1079,20 +1079,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2027-01-01T14:09:17.429192Z",
+      "first_seen_at": "2027-01-01T23:03:24.104394Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.55.0",
+      "release": "v0.55.2",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
-      "risk_score": 587,
+      "risk_score": 602,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "d7964a3e0620a1aa0b826036c334a2711b34301c"
+      "source_commit": "0ca803dc1fc17f3e3eaf3708673bdf6381e672c1"
     },
     {
       "artifact_sha256": "b3006ecdc34933b69d0518492d5344cb248a08f4f0042fc3dab7faede6fd6f38",
@@ -1564,5 +1564,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53149106375"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53212835079"
 }
