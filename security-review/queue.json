@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:04:02.848993Z",
+  "generated_at": "2027-01-01T00:05:42.275012Z",
   "item_count": 36,
   "items": [
     {
@@ -649,7 +649,7 @@
       "source_commit": "f6ce192b25b43679df058e7a144997a54cc99a31"
     },
     {
-      "artifact_sha256": "768ac9bc70cc770d7c0c910ea7078e4501c323cd990917bce9083108aa834bd8",
+      "artifact_sha256": "7e092f811cac9fbd1f63efde32a92d8138997d51c2aa3409a811eed1c714a293",
       "baseline_artifact_sha256": "92610937d8fd91392aecf1a1a7613d9208fdb838dd934c7d262de759c10d7585",
       "baseline_release": "v3.0.1",
       "changed_capabilities": [
@@ -657,34 +657,34 @@
           "id": "command_execution",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "rule profile +1/-0",
+          "summary": "rule profile +2/-0",
           "title": "Command and process execution"
         },
         {
           "id": "network_communication",
           "reviewer_attention": true,
           "status_change": "unchanged",
-          "summary": "network destinations +1/-0",
+          "summary": "network destinations +2/-1",
           "title": "Network communication"
         }
       ],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-12-31T18:04:02.848993Z",
+      "first_seen_at": "2027-01-01T00:05:42.275012Z",
       "plugin_name": "ThemeDeck",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v4.4.0",
+      "release": "v4.5.3",
       "repository": "https://github.com/BrenticusMaximus/ThemeDeck",
       "reviewer_attention_count": 2,
-      "risk_score": 87,
+      "risk_score": 92,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "3e790bdf3a2a1b4a3eabe9c9e15a63ea28ffc00a"
+      "source_commit": "3f18e72f19b8ae183009d5661049970e205bffab"
     },
     {
       "artifact_sha256": "7ebadc4bfd0eeec84b9d4d39dfcae39f893fe05e80521caf431a8f4fafde54de",
@@ -1564,5 +1564,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53013165347"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53059343649"
 }
