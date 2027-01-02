@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:03:24.104394Z",
+  "generated_at": "2027-01-02T12:48:25.376280Z",
   "item_count": 36,
   "items": [
     {
@@ -776,7 +776,7 @@
       "source_commit": "382eea7299e3bbacacd3aa0b8db8768fdf267d2a"
     },
     {
-      "artifact_sha256": "6bcc8106e67a399c8430fdc4a224659a2a11fa1c33b9e28a7f61f46d601c6b60",
+      "artifact_sha256": "d86018a387b26c4ba6d172fd721d7f7bca226e884e445190a1ceae72abbbd49c",
       "baseline_artifact_sha256": "e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07",
       "baseline_release": "panel-de-control-v0.37.1",
       "changed_capabilities": [
@@ -826,20 +826,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2027-01-01T23:03:24.104394Z",
+      "first_seen_at": "2027-01-02T12:48:25.376280Z",
       "plugin_name": "Panel de Control",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "panel-de-control-v0.122.0",
+      "release": "panel-de-control-v0.123.0",
       "repository": "https://github.com/Hooandee/panel-de-control",
       "reviewer_attention_count": 6,
       "risk_score": 1197,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "fdc9c360b90fedb25acb9ca6755aad69373322ba"
+      "source_commit": "7230c48c0bfbe80d0178a044065367894ece49af"
     },
     {
       "artifact_sha256": "d978c9f19b2a0869811b8167f338abbab8be3ce941182d2753df2131acdc7db4",
@@ -1029,7 +1029,7 @@
       "source_commit": "a2b4ae68054f46ca729b1c3057a28359965cea40"
     },
     {
-      "artifact_sha256": "f4388acc2ffa331b2e63377cb2286ac05b1280a68a70c7807b4946d37fb487a7",
+      "artifact_sha256": "b99b13b47b374ad81854171a03715c7e22d6081ddcb7e17de14b8abadc08c1d1",
       "baseline_artifact_sha256": "3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed",
       "baseline_release": "v0.3.2",
       "changed_capabilities": [
@@ -1079,20 +1079,20 @@
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2027-01-01T23:03:24.104394Z",
+      "first_seen_at": "2027-01-02T12:48:25.376280Z",
       "plugin_name": "Achievement Companion",
       "priority": "high",
       "reasons": [
         "new_artifact",
         "security_delta"
       ],
-      "release": "v0.55.2",
+      "release": "v0.55.3",
       "repository": "https://github.com/parvagans/achievement-companion",
       "reviewer_attention_count": 6,
       "risk_score": 602,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "0ca803dc1fc17f3e3eaf3708673bdf6381e672c1"
+      "source_commit": "90bd3ff816580e528968e2c5df91408255225acb"
     },
     {
       "artifact_sha256": "b3006ecdc34933b69d0518492d5344cb248a08f4f0042fc3dab7faede6fd6f38",
@@ -1431,26 +1431,26 @@
       "source_commit": "5ed4a34006028abf16f4e4a6748db04c3723aca3"
     },
     {
-      "artifact_sha256": "605a4b85b574d4574a8a5711087633a946b69e330542f2afadc110df600c59e8",
+      "artifact_sha256": "223ba2c5805f34a72de712c6ef2560ea5b4a24dfd4fc9478a6d56a544ec3030a",
       "baseline_artifact_sha256": "6fa09e2dbfa76af695b74e4eb918a62ef94573c5b131a304dc5fec58fe5d56b3",
       "baseline_release": "v1.4.8",
       "changed_capabilities": [],
       "comparison_status": "compared",
       "error_count": 0,
       "final_classification": "MANUAL_REVIEW",
-      "first_seen_at": "2026-10-22T21:04:31.357640Z",
+      "first_seen_at": "2027-01-02T12:48:25.376280Z",
       "plugin_name": "Docky",
       "priority": "normal",
       "reasons": [
         "new_artifact"
       ],
-      "release": "v1.4.15",
+      "release": "v1.4.16",
       "repository": "https://github.com/datbird/docky",
       "reviewer_attention_count": 0,
-      "risk_score": 227,
+      "risk_score": 232,
       "same_artifact": false,
       "scanner_failures": [],
-      "source_commit": "a5cfc537a8baf928d269dc5742f53098f12caf3b"
+      "source_commit": "b6772008160128db258b25d5194bf50c92add1f7"
     },
     {
       "artifact_sha256": "58614ab76694cc8f66a9b6570329e03a283ff29e089cb78fe29e6d2ef6c209e3",
@@ -1564,5 +1564,5 @@
     }
   ],
   "schema_version": "1",
-  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53212835079"
+  "source_run_url": "https://github.com/zany130/decky-plugins-extended/actions/runs/53299127899"
 }

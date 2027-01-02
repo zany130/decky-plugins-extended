@@ -1,8 +1,8 @@
 # Security Review Queue
 
 Pending artifacts: **36** — critical 6, high 22, normal 8.
-Generated: `2027-01-01T23:03:24.104394Z`
-Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53212835079
+Generated: `2027-01-02T12:48:25.376280Z`
+Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs/53299127899
 
 | Priority | Plugin | Candidate | Baseline | Classification | Why |
 | --- | --- | --- | --- | --- | --- |
@@ -21,12 +21,12 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | DeckyClash | v0.1.2 / `7ebadc4bfd0e` | unavailable | MANUAL\_REVIEW | baseline unavailable |
 | **HIGH** | Tender | tender-v0.33.2 / `ac681d7e2826` | decky-romm-sync-v0.30.1 / `254a911f01e6` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MoonDeck | nightly / `0b86bde41805` | unavailable | MANUAL\_REVIEW | baseline unavailable |
-| **HIGH** | Panel de Control | panel-de-control-v0.122.0 / `6bcc8106e67a` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Panel de Control | panel-de-control-v0.123.0 / `d86018a387b2` | panel-de-control-v0.37.1 / `e20cce88c57d` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Prysm | v0.4.0 / `d978c9f19b2a` | v0.2.0 / `516ada5cf2b9` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Unifideck | Release-0.8.1 / `387663fef88c` | Release-0.7.3 / `dd9943ce6b0c` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Steamcord | v1.57.0 / `fde2adb4d326` | v1.21.1 / `4c0ca32204c2` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | 16:10 Fixes | v0.1.21 / `bcf97ba1f39a` | v0.1.16 / `a8924e945dcf` | MANUAL\_REVIEW | new artifact, security delta |
-| **HIGH** | Achievement Companion | v0.55.2 / `f4388acc2ffa` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
+| **HIGH** | Achievement Companion | v0.55.3 / `b99b13b47b37` | v0.3.2 / `3f0260c0a552` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Decky Vibrance HDR | 2.0.1 / `b3006ecdc349` | 1.0.1 / `8bbf5601ea5b` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | Deck Shelves | v3.5.2 / `1747f29caf83` | v3.1.0 / `71a7c6d4f53e` | MANUAL\_REVIEW | new artifact, security delta |
 | **HIGH** | MagicBlack | 2.0.3 / `c70bfa31fd5c` | 2.0.0 / `7d8257c26a06` | MANUAL\_REVIEW | new artifact, security delta |
@@ -36,7 +36,7 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 | **HIGH** | Decky Notifications | 1.0 / `c48de9ce7a8b` | unavailable | PASS\_WITH\_WARNINGS | baseline unavailable |
 | **NORMAL** | Game Sync | 20261219153451 / `d0163cf89dcb` | 20260530153903 / `f5a6fd360016` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | ProtonDB Badges | v1.4.1 / `622d71d30075` | v1.3.3 / `0cbf5948ca5a` | PASS\_WITH\_WARNINGS | new artifact |
-| **NORMAL** | Docky | v1.4.15 / `605a4b85b574` | v1.4.8 / `6fa09e2dbfa7` | MANUAL\_REVIEW | new artifact |
+| **NORMAL** | Docky | v1.4.16 / `223ba2c5805f` | v1.4.8 / `6fa09e2dbfa7` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | vpn-deck | v3.0.0 / `58614ab76694` | v2.3.0 / `27936a0a8228` | MANUAL\_REVIEW | new artifact |
 | **NORMAL** | CheatDeck | v2.1.0 / `7100e9cf75b0` | v2.0.0 / `32e2931f9ca8` | PASS\_WITH\_WARNINGS | new artifact |
 | **NORMAL** | Launch Options | v1.16.1 / `685a6cd500e7` | v1.14.0 / `377c1625de95` | MANUAL\_REVIEW | new artifact |
@@ -259,10 +259,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Panel de Control
 
 - Repository: `https://github.com/Hooandee/panel-de-control`
-- Candidate: `panel-de-control-v0.122.0` — `6bcc8106e67a399c8430fdc4a224659a2a11fa1c33b9e28a7f61f46d601c6b60`
+- Candidate: `panel-de-control-v0.123.0` — `d86018a387b26c4ba6d172fd721d7f7bca226e884e445190a1ceae72abbbd49c`
 - Classification: **MANUAL\_REVIEW** (risk 1197)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2027-01-01T23:03:24.104394Z`
+- First seen: `2027-01-02T12:48:25.376280Z`
 - Accepted baseline: `panel-de-control-v0.37.1` — `e20cce88c57d2d4e4793c6b759d7bc4fdc6b51060469764e31e62b7ae05fdb07`
 - Capability changes:
   - **Command and process execution:** rule profile +3/-0 — **review**
@@ -328,10 +328,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Achievement Companion
 
 - Repository: `https://github.com/parvagans/achievement-companion`
-- Candidate: `v0.55.2` — `f4388acc2ffa331b2e63377cb2286ac05b1280a68a70c7807b4946d37fb487a7`
+- Candidate: `v0.55.3` — `b99b13b47b374ad81854171a03715c7e22d6081ddcb7e17de14b8abadc08c1d1`
 - Classification: **MANUAL\_REVIEW** (risk 602)
 - Comparison: `compared`; reviewer-attention changes: 6
-- First seen: `2027-01-01T23:03:24.104394Z`
+- First seen: `2027-01-02T12:48:25.376280Z`
 - Accepted baseline: `v0.3.2` — `3f0260c0a5526a5d921e35c3cf0ca6e2d5a15d098ae1c0d9f6991711662a70ed`
 - Capability changes:
   - **Command and process execution:** not\_observed -\> observed; rule profile +2/-0 — **review**
@@ -452,10 +452,10 @@ Source audit run: https://github.com/zany130/decky-plugins-extended/actions/runs
 ## Docky
 
 - Repository: `https://github.com/datbird/docky`
-- Candidate: `v1.4.15` — `605a4b85b574d4574a8a5711087633a946b69e330542f2afadc110df600c59e8`
-- Classification: **MANUAL\_REVIEW** (risk 227)
+- Candidate: `v1.4.16` — `223ba2c5805f34a72de712c6ef2560ea5b4a24dfd4fc9478a6d56a544ec3030a`
+- Classification: **MANUAL\_REVIEW** (risk 232)
 - Comparison: `compared`; reviewer-attention changes: 0
-- First seen: `2026-10-22T21:04:31.357640Z`
+- First seen: `2027-01-02T12:48:25.376280Z`
 - Accepted baseline: `v1.4.8` — `6fa09e2dbfa76af695b74e4eb918a62ef94573c5b131a304dc5fec58fe5d56b3`
 - Capability changes: none observed in the comparison model.
 
